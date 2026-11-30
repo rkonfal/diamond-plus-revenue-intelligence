@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:44:21.332972+01:00",
+  "generatedAt": "2026-11-30T11:11:55.825384+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
@@ -14,8 +14,8 @@
       "label": "CZ",
       "inventory": {
         "items": 830,
-        "availableStockTotal": 286014,
-        "pendingStockTotal": 2911,
+        "availableStockTotal": 285680,
+        "pendingStockTotal": 1986,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -23,16 +23,16 @@
         "items": 200,
         "scannedPages": 2,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-11-27T19:40:02+01:00",
-        "newestTimestamp": "2026-11-30T00:40:04+01:00"
+        "oldestTimestamp": "2026-11-28T16:00:05+01:00",
+        "newestTimestamp": "2026-11-30T11:10:04+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
         "items": 681,
-        "availableStockTotal": 47408,
-        "pendingStockTotal": 325,
+        "availableStockTotal": 46997,
+        "pendingStockTotal": 500,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,8 +40,8 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-11-23T07:39:27+01:00",
-        "newestTimestamp": "2026-11-30T00:05:14+01:00"
+        "oldestTimestamp": "2026-11-23T08:30:41+01:00",
+        "newestTimestamp": "2026-11-30T09:05:21+01:00"
       }
     }
   },
@@ -64,7 +64,7 @@
     ],
     "priorities": [
       "Prověřit A produkty v riziku výpadku (24 SKU): 120105, 57010, 30115.",
-      "Dohlédnout 25106 (ŠAMPON NA VLASY “SNAKE FACTOR”), aktuálně 7 ks.",
+      "Dohlédnout 25106 (ŠAMPON NA VLASY “SNAKE FACTOR”), aktuálně 6 ks.",
       "Projít 1 problematických nebo stornovaných objednávek z včerejška.",
       "Projít nejbližší expirace v 4PX a rozhodnout o doprodeji nebo přesunu zásoby."
     ]
@@ -73,8 +73,8 @@
     "datedSkuCount": 330,
     "czSkuCount": 326,
     "skSkuCount": 310,
-    "datedRowCount": 722,
-    "czRowCount": 375,
+    "datedRowCount": 720,
+    "czRowCount": 373,
     "skRowCount": 347
   },
   "storeExpiry": {
@@ -93,10 +93,10 @@
   },
   "pairing": {
     "allCodes": 3160,
-    "pairedProducts": 364,
-    "onlyInWpj": 1730,
+    "pairedProducts": 363,
+    "onlyInWpj": 1731,
     "onlyIn4px": 1,
-    "stockMismatch": 700,
+    "stockMismatch": 706,
     "lowAfterSales": 2,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
@@ -107,31 +107,31 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "11/2026",
-      "revenue": 21076553.81,
-      "cogsAndFees": 16478448.87,
+      "revenue": 21133224.94,
+      "cogsAndFees": 16518672.42,
       "logistics": 99886.88,
       "marketing": 222296.7,
-      "opex": 1422202.12,
+      "opex": 1495267.79,
       "depreciation": 399556.0,
-      "other": 52701.77,
-      "grossMargin": 4598104.94,
-      "afterLogistics": 4498218.06,
-      "afterMarketing": 4275921.36,
-      "operatingMargin": 2853719.24,
-      "ebit": 2454163.24,
-      "profit": 2506865.01,
+      "other": 52655.63,
+      "grossMargin": 4614552.52,
+      "afterLogistics": 4514665.64,
+      "afterMarketing": 4292368.94,
+      "operatingMargin": 2797101.15,
+      "ebit": 2397545.15,
+      "profit": 2450200.78,
       "grossMarginPct": 21.8,
       "marketingPct": 1.1,
       "logisticsPct": 0.5,
-      "operatingMarginPct": 13.5,
-      "profitPct": 11.9
+      "operatingMarginPct": 13.2,
+      "profitPct": 11.6
     },
     "cash": {
-      "cashOnAccounts": 13690658.74,
-      "unpaidInvoices": 48413.68,
-      "netCashPosition": 13642245.06,
-      "overdueInvoicesCount": 7,
-      "overdueInvoicesAmount": 48413.68,
+      "cashOnAccounts": 13694923.49,
+      "unpaidInvoices": 44808.63,
+      "netCashPosition": 13650114.86,
+      "overdueInvoicesCount": 4,
+      "overdueInvoicesAmount": 41524.63,
       "largestPayables": [
         {
           "code": "PF1447/2026",
@@ -142,12 +142,12 @@
           "status": "10 dní PO SPLATNOSTI"
         },
         {
-          "code": "PF1613/2026",
-          "vendor": "OpenAI OpCo, LLC",
-          "dueDate": "18.11.2026",
-          "amountTotal": 6000.0,
-          "amountDue": 6000.0,
-          "status": "12 dní PO SPLATNOSTI"
+          "code": "PF1619/2026",
+          "vendor": "AIRWEB, spol. s r.o.",
+          "dueDate": "14.12.2026",
+          "amountTotal": 2284.0,
+          "amountDue": 2284.0,
+          "status": "14 dní do splatnosti"
         },
         {
           "code": "PF1409/2026",
@@ -158,20 +158,12 @@
           "status": "34 dní PO SPLATNOSTI"
         },
         {
-          "code": "PF1612/2026",
-          "vendor": "OpenAI OpCo, LLC",
-          "dueDate": "17.11.2026",
-          "amountTotal": 444.97,
-          "amountDue": 444.97,
-          "status": "13 dní PO SPLATNOSTI"
-        },
-        {
-          "code": "PF1611/2026",
-          "vendor": "OpenAI OpCo, LLC",
-          "dueDate": "18.11.2026",
-          "amountTotal": 444.08,
-          "amountDue": 444.08,
-          "status": "12 dní PO SPLATNOSTI"
+          "code": "PF1620/2026",
+          "vendor": "Karel Tumpach",
+          "dueDate": "14.12.2026",
+          "amountTotal": 1000.0,
+          "amountDue": 1000.0,
+          "status": "14 dní do splatnosti"
         },
         {
           "code": "PF1467/2026",
@@ -205,8 +197,8 @@
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 4362047.3,
-            "includedBalance": 4362047.3
+            "balance": 4362885.04,
+            "includedBalance": 4362885.04
           },
           {
             "accountCode": "221118",
@@ -247,8 +239,8 @@
             "accountCode": "221005",
             "accountLabel": "221005: 2501338690/2010 FIO EUR",
             "currency": "CZK: Česká koruna",
-            "balance": 37645.69,
-            "includedBalance": 37645.69
+            "balance": 41072.7,
+            "includedBalance": 41072.7
           },
           {
             "accountCode": "211000",
@@ -379,7 +371,7 @@
       "performanceSpend": 12396.7,
       "brandSpend": 209900.0,
       "totalSpend": 222296.7,
-      "revenue": 21076553.81,
+      "revenue": 21133224.94,
       "spendShareOfRevenuePct": 1.1
     },
     "topSupplier": {
@@ -398,13 +390,13 @@
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 38385527.0,
+      "networkRevenueCzkEquiv": 38392599.0,
       "novicePartners": 28,
       "networkPartners": 50,
       "noviceOrders": 0.0,
-      "networkOrders": 23185.0,
+      "networkOrders": 23195.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5347.0,
+      "networkOrderingCustomers": 5348.0,
       "topNovicePartner": {
         "partnerCode": "wfo2eg",
         "partnerName": "Soňa Adamcová",
@@ -413,7 +405,7 @@
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 10573105.0
+        "revenueCzkEquiv": 10574532.0
       }
     }
   },
@@ -506,26 +498,26 @@
   },
   "twistoWatchdog": {
     "ready": true,
-    "status": "ok",
+    "status": "warn",
     "summary": {
       "windowDays": 90,
-      "twistoBatchCount": 17,
+      "twistoBatchCount": 18,
       "twistoPaidBatchCount": 17,
       "bankTwistoTransactionCount": 17,
       "matchedBatchCount": 17,
-      "unmatchedBatchCount": 0,
+      "unmatchedBatchCount": 1,
       "unmatchedBankTransactions": 0,
       "twistoPaidAmount": 100989.0,
       "twistoMatchedAmount": 100989.0,
       "bankReceivedAmount": 100989.0,
-      "openBatchAmount": 0,
+      "openBatchAmount": 3253.0,
       "bankVsTwistoDelta": 0.0,
       "wpjTwistoOrderCount": 4,
       "wpjTwistoOrderAmount": 11609.0,
-      "twistoOrderAmount": 790784.0,
+      "twistoOrderAmount": 794037.0,
       "historicalMatchedBatchAmount": 100989.0,
-      "wpjVsTwistoOrderDelta": -779175.0,
-      "oldestOpenBatchDays": null
+      "wpjVsTwistoOrderDelta": -782428.0,
+      "oldestOpenBatchDays": 1
     },
     "source": {
       "twisto": {
@@ -545,6 +537,6 @@
         "message": "WPJ twisto objednávky z historie objednávek."
       }
     },
-    "message": null
+    "message": "Twisto batch bez bankovního matchnutí: 3253.00 Kč"
   }
 }
