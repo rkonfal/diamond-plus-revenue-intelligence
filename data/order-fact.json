@@ -16511,11 +16511,11 @@
         "code": "CZK"
       },
       "dateCreated": "2026-11-30T18:57:19+01:00",
-      "cancelled": false,
+      "cancelled": true,
       "isPaid": true,
       "status": {
-        "id": 1,
-        "name": "přijatá"
+        "id": 9,
+        "name": "stornovaná"
       },
       "totalPrice": {
         "withVat": 2213,
@@ -16615,6 +16615,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7983319,
+          "adminId": 34,
+          "orderStatus": "stornovaná",
+          "date": "2026-12-01T07:19:01+01:00",
+          "comment": "Objednávka stornována.",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983320,
+          "adminId": 34,
+          "orderStatus": "stornovaná",
+          "date": "2026-12-01T07:19:01+01:00",
+          "comment": "<p>mrzí nás to, ale potvrzujeme, že vaše objednávku 261347714 byla stornována 😢.</p><p></p>",
+          "notifyStatus": "YES",
+          "data": "\"{\\\"email_type\\\": \\\"ORDER_STORNO\\\", \\\"subject\\\": \\\"Va\\\\u0161e objedn\\\\u00e1vka 261347714 byla stornovan\\\\u00e1 \\\\ud83d\\\\ude22\\\", \\\"isAdminEmail\\\": false, \\\"email_id\\\": \\\"6b0e66d59e3a8\\\"}\""
         }
       ],
       "deliveryType": {
@@ -25187,8 +25205,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 1,
-        "name": "přijatá"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 0,
@@ -25457,6 +25475,15 @@
           "orderStatus": "přijatá",
           "date": "2026-11-30T15:15:04+01:00",
           "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984532,
+          "adminId": 33,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T14:59:55+01:00",
+          "comment": "",
           "notifyStatus": "NO",
           "data": "null"
         }
@@ -30639,8 +30666,8 @@
       "cancelled": false,
       "isPaid": false,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 714,
@@ -30755,6 +30782,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T20:14:28+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983846,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T11:00:08+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983847,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T11:00:08+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -32357,8 +32402,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 4340,
@@ -32509,6 +32554,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:11:24+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985111,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T17:55:05+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985112,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T17:55:05+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -32895,8 +32958,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 1947,
@@ -33038,6 +33101,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:11:25+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984630,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T15:25:03+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984631,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T15:25:03+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -33191,8 +33272,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 836,
@@ -33343,6 +33424,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:03:21+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983995,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T11:50:02+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983996,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T11:50:02+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -33606,8 +33705,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 972,
@@ -33758,6 +33857,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:03:14+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984686,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T15:40:12+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984687,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T15:40:12+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -34063,8 +34180,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 351,
@@ -34215,6 +34332,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T18:46:46+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984462,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T14:35:03+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984463,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T14:35:03+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -34517,8 +34652,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 0,
@@ -34663,6 +34798,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984891,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T16:30:06+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984892,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T16:30:07+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -34705,8 +34858,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 1744,
@@ -34851,6 +35004,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7985101,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T17:50:05+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985102,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T17:50:05+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -34965,8 +35136,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 1661,
@@ -35111,6 +35282,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7985011,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T17:05:02+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985012,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T17:05:02+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -35177,8 +35366,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 2476,
@@ -35329,6 +35518,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:11:24+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984688,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T15:40:12+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984689,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T15:40:12+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -35506,8 +35713,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 3294,
@@ -35649,6 +35856,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:11:23+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984262,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T13:30:07+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984263,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T13:30:07+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -35862,8 +36087,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 393,
@@ -36017,6 +36242,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984384,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T14:10:07+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984383,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T14:10:07+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -36083,8 +36326,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 4109,
@@ -36235,6 +36478,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:11:27+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984336,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T13:55:15+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984337,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T13:55:15+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -36663,8 +36924,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 2211,
@@ -36816,6 +37077,24 @@
           "orderStatus": "expedováno",
           "date": "2026-11-30T20:14:27+01:00",
           "comment": "[4PX] Změna stavu: carrier_picked_up",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984334,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T13:55:03+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984335,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T13:55:03+01:00",
+          "comment": null,
           "notifyStatus": "NO",
           "data": "null"
         }
@@ -37052,8 +37331,8 @@
       "cancelled": false,
       "isPaid": false,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 1862,
@@ -37171,6 +37450,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984859,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T16:25:12+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984860,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T16:25:12+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -37249,8 +37546,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 2662,
@@ -37401,6 +37698,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:11:25+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985103,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T17:50:05+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985104,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T17:50:05+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -37590,8 +37905,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 2085,
@@ -37736,6 +38051,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7985078,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T17:35:10+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985079,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T17:35:10+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -37862,8 +38195,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 1329,
@@ -38008,6 +38341,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7983777,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T10:35:06+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983778,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T10:35:06+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985301,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T19:40:09+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985302,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T19:40:09+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -38098,8 +38467,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 1044,
@@ -38244,6 +38613,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984083,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T12:25:03+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984084,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T12:25:03+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984983,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T16:50:04+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984984,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T16:50:04+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -38310,8 +38715,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 2135,
@@ -38453,6 +38858,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:11:26+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985192,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T18:35:03+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985193,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T18:35:03+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -38830,8 +39253,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 514,
@@ -38976,6 +39399,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984702,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T15:40:13+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984703,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T15:40:13+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985194,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T18:45:03+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985195,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T18:45:03+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -39042,8 +39501,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 229,
@@ -39197,6 +39656,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984690,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T15:40:12+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984691,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T15:40:12+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -39263,8 +39740,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 706,
@@ -39418,6 +39895,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984212,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T13:10:03+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984213,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T13:10:03+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985153,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T18:10:06+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985154,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T18:10:06+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -39520,8 +40033,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 568,
@@ -39675,6 +40188,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984881,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T16:30:06+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984882,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T16:30:06+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -39753,8 +40284,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 2151,
@@ -39905,6 +40436,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:11:27+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984508,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T14:50:06+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984509,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T14:50:06+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -40234,8 +40783,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 2516,
@@ -40386,6 +40935,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T19:23:36+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985051,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T17:15:12+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985052,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T17:15:12+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -40635,8 +41202,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 789,
@@ -40790,6 +41357,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984112,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T12:40:16+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984113,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T12:40:16+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -40892,8 +41477,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 31.4,
@@ -41044,6 +41629,42 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T20:37:52+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983901,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T11:15:19+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983902,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T11:15:19+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984066,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T12:20:03+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984067,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T12:20:03+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -41316,8 +41937,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 365,
@@ -41471,6 +42092,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7983745,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T10:25:09+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983746,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T10:25:09+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984673,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T15:35:08+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984674,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T15:35:08+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -41549,8 +42206,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 1427,
@@ -41704,6 +42361,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7983410,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T08:20:04+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983411,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T08:20:04+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984813,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T16:15:04+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984814,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T16:15:04+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -41818,8 +42511,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 2214,
@@ -41973,6 +42666,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7983679,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T10:10:08+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983680,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T10:10:08+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984355,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T14:05:02+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984356,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T14:05:02+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -42075,8 +42804,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 1612,
@@ -42221,6 +42950,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7985109,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T17:55:05+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7985110,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T17:55:05+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -42299,8 +43046,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 640,
@@ -42433,6 +43180,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T20:24:26+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984054,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T12:10:07+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984055,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T12:10:07+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -42711,8 +43476,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 590,
@@ -42857,6 +43622,42 @@
           "comment": "<p><p dir=\"ltr\">Vaši objednávku dnes převzala Zásilkovna, která Vás bude brzy kontaktovat ohledně přesného termínu vyzvednutí na pobočce:<br />\r\nMartina Matušková<br/>Z-BOX<br/>Barákova 1250<br/>337 01 Rokycany<br/>Česká republika<br />\r\n<br />\r\nBuďte na převzetí připraven/á a <strong>sledujte</strong> svůj balíček <strong>online</strong> <a href=\"https://tracking.packeta.com/cs/?id=Z3492549098\">zde</a> pod číslem <strong>Z3492549098</strong>.</p>\r\n\r\n<p dir=\"ltr\">Objednávku jste uhradil/a bezpečnou platbou online.</p></p><p> </p><p>Nezapomeňte, že jsme tu pro Vás, a že se na nás můžete kdykoliv obrátit. </p>",
           "notifyStatus": "YES",
           "data": "\"{\\\"email_type\\\": \\\"Zpr\\\\u00e1vy u\\\\u017eivatel\\\\u016fm: Odesl\\\\u00e1no\\\", \\\"subject\\\": \\\"Kr\\\\u00e1lovstv\\\\u00ed tianDe - objedn\\\\u00e1vka 261347601 je na cest\\\\u011b k V\\\\u00e1m\\\", \\\"isAdminEmail\\\": false, \\\"initiator\\\": \\\"autopilot\\\", \\\"email_id\\\": \\\"6b0dcb14c0a83\\\"}\""
+        },
+        {
+          "id": 7984122,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T12:45:14+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984123,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T12:45:14+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984855,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T16:25:11+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984856,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T16:25:11+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -43096,8 +43897,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 567,
@@ -43251,6 +44052,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984724,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T15:45:03+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984725,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T15:45:03+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984795,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T16:05:07+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984796,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T16:05:07+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -43353,8 +44190,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 623,
@@ -43496,6 +44333,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T18:46:45+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984575,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T15:10:06+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984576,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T15:10:07+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -43822,8 +44677,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 1138,
@@ -43968,6 +44823,24 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984775,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T16:00:23+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984776,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T16:00:23+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -44070,8 +44943,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 545,
@@ -44225,6 +45098,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7984357,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T14:05:02+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984358,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T14:05:03+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984936,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T16:40:02+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984937,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T16:40:02+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -44291,8 +45200,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 5,
+        "name": "doručeno"
       },
       "totalPrice": {
         "withVat": 649,
@@ -44446,6 +45355,42 @@
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
+        },
+        {
+          "id": 7983925,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T11:25:16+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983926,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T11:25:16+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983968,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T11:35:06+01:00",
+          "comment": "[4PX] Změna stavu: delivered",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983969,
+          "adminId": null,
+          "orderStatus": "doručeno",
+          "date": "2026-12-01T11:35:06+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -44560,8 +45505,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 347,
@@ -44712,6 +45657,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T18:46:43+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984093,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T12:30:05+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7984094,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T12:30:05+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -44915,8 +45878,8 @@
       "cancelled": false,
       "isPaid": false,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 2265,
@@ -45031,6 +45994,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-11-30T20:14:31+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983791,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-01T10:40:18+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 7983792,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-01T10:40:18+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"

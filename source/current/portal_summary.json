@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:04:56.480568+01:00",
+  "generatedAt": "2026-12-01T19:20:20.488145+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
@@ -14,25 +14,25 @@
       "label": "CZ",
       "inventory": {
         "items": 830,
-        "availableStockTotal": 284893,
-        "pendingStockTotal": 1029,
+        "availableStockTotal": 285795,
+        "pendingStockTotal": 393,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
       "outbound": {
-        "items": 200,
-        "scannedPages": 2,
+        "items": 300,
+        "scannedPages": 3,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-11-29T20:00:08+01:00",
-        "newestTimestamp": "2026-12-01T02:00:03+01:00"
+        "oldestTimestamp": "2026-11-29T19:45:03+01:00",
+        "newestTimestamp": "2026-12-01T19:20:03+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
         "items": 681,
-        "availableStockTotal": 46822,
-        "pendingStockTotal": 97,
+        "availableStockTotal": 46650,
+        "pendingStockTotal": 43,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,8 +40,8 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-11-23T12:50:25+01:00",
-        "newestTimestamp": "2026-11-30T21:35:15+01:00"
+        "oldestTimestamp": "2026-11-23T21:00:30+01:00",
+        "newestTimestamp": "2026-12-01T16:20:18+01:00"
       }
     }
   },
@@ -51,28 +51,30 @@
     "orders": 205,
     "revenueWithVat": 292062.62,
     "averageOrderValue": 1424.7,
-    "problematicOrders": 0
+    "problematicOrders": 1
   },
   "report": {
     "date": "2026-11-30",
     "shipments": 179,
     "alerts": [
-      "2 včera prodaných produktů je teď na nízkém skladu.",
+      "1 problematických nebo stornovaných objednávek.",
+      "4 včera prodaných produktů je teď na nízkém skladu.",
       "10 skladových pozic je v mínusu.",
       "24 A produktů je v kritickém riziku výpadku."
     ],
     "priorities": [
       "Prověřit A produkty v riziku výpadku (24 SKU): 120105, 57010, 30115.",
       "Dohlédnout 25106 (ŠAMPON NA VLASY “SNAKE FACTOR”), aktuálně 5 ks.",
+      "Projít 1 problematických nebo stornovaných objednávek z včerejška.",
       "Projít nejbližší expirace v 4PX a rozhodnout o doprodeji nebo přesunu zásoby."
     ]
   },
   "expiries": {
-    "datedSkuCount": 330,
-    "czSkuCount": 325,
+    "datedSkuCount": 329,
+    "czSkuCount": 324,
     "skSkuCount": 309,
-    "datedRowCount": 716,
-    "czRowCount": 371,
+    "datedRowCount": 714,
+    "czRowCount": 369,
     "skRowCount": 345
   },
   "storeExpiry": {
@@ -94,8 +96,8 @@
     "pairedProducts": 363,
     "onlyInWpj": 1731,
     "onlyIn4px": 1,
-    "stockMismatch": 700,
-    "lowAfterSales": 3,
+    "stockMismatch": 701,
+    "lowAfterSales": 5,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
   },
@@ -105,29 +107,29 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "12/2026",
-      "revenue": 0.0,
-      "cogsAndFees": 3650.0,
+      "revenue": 147378.86,
+      "cogsAndFees": 113782.89,
       "logistics": 0.0,
       "marketing": 0.0,
       "opex": 17278.0,
       "depreciation": 399556.0,
       "other": -3291.71,
-      "grossMargin": -3650.0,
-      "afterLogistics": -3650.0,
-      "afterMarketing": -3650.0,
-      "operatingMargin": -20928.0,
-      "ebit": -420484.0,
-      "profit": -423775.71,
-      "grossMarginPct": null,
-      "marketingPct": null,
-      "logisticsPct": null,
-      "operatingMarginPct": null,
-      "profitPct": null
+      "grossMargin": 33595.97,
+      "afterLogistics": 33595.97,
+      "afterMarketing": 33595.97,
+      "operatingMargin": 16317.97,
+      "ebit": -383238.03,
+      "profit": -386529.74,
+      "grossMarginPct": 22.8,
+      "marketingPct": 0.0,
+      "logisticsPct": 0.0,
+      "operatingMarginPct": 11.1,
+      "profitPct": -262.3
     },
     "cash": {
-      "cashOnAccounts": 13725321.49,
+      "cashOnAccounts": 18332316.89,
       "unpaidInvoices": 43530.63,
-      "netCashPosition": 13681790.86,
+      "netCashPosition": 18288786.26,
       "overdueInvoicesCount": 3,
       "overdueInvoicesAmount": 40246.63,
       "largestPayables": [
@@ -184,11 +186,18 @@
             "includedBalance": 4857983.04
           },
           {
+            "accountCode": "221115",
+            "accountLabel": "221115: 131-3675980207/0100 KB CZK",
+            "currency": "CZK: Česká koruna",
+            "balance": 4581742.4,
+            "includedBalance": 4581742.4
+          },
+          {
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 4393283.04,
-            "includedBalance": 4393283.04
+            "balance": 4418536.04,
+            "includedBalance": 4418536.04
           },
           {
             "accountCode": "221118",
@@ -336,13 +345,6 @@
             "currency": "CHF: Švýcarský frank",
             "balance": -217.02,
             "includedBalance": 0.0
-          },
-          {
-            "accountCode": "221001",
-            "accountLabel": "221001: 2901338673/2010 FIO CZK",
-            "currency": "PLN: Polský zlotý",
-            "balance": -3310.32,
-            "includedBalance": 0.0
           }
         ]
       }
@@ -361,8 +363,8 @@
       "performanceSpend": 0.0,
       "brandSpend": 0.0,
       "totalSpend": 0.0,
-      "revenue": 0.0,
-      "spendShareOfRevenuePct": null
+      "revenue": 147378.86,
+      "spendShareOfRevenuePct": 0.0
     },
     "topSupplier": null
   },
@@ -377,22 +379,22 @@
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 38431259.0,
+      "networkRevenueCzkEquiv": 38488345.0,
       "novicePartners": 28,
       "networkPartners": 50,
       "noviceOrders": 0.0,
-      "networkOrders": 23224.0,
+      "networkOrders": 23261.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5351.0,
+      "networkOrderingCustomers": 5355.0,
       "topNovicePartner": {
-        "partnerCode": "mykltv",
-        "partnerName": "olcasvo@post.cz",
+        "partnerCode": "yb5tfo",
+        "partnerName": "Kateřina Mrnková",
         "revenueCzkEquiv": 0.0
       },
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 10585844.0
+        "revenueCzkEquiv": 10600593.0
       }
     }
   },
