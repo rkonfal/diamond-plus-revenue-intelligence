@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "focus": {
     "mode": "current_month",
     "label": "12/2026",
     "dateFrom": "2026-12-01",
-    "dateTo": "2026-12-02"
+    "dateTo": "2026-12-03"
   },
   "sourceStatus": {
     "portal": {
@@ -16,7 +16,7 @@
         "performanceSpend": 0.0,
         "brandSpend": 0.0,
         "totalSpend": 0.0,
-        "revenue": 760880.88,
+        "revenue": 773623.51,
         "spendShareOfRevenuePct": 0.0
       },
       "topSupplier": null
@@ -27,39 +27,47 @@
       "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
       "currentMonth": {
         "label": "12/2026",
-        "revenue": 760880.88,
-        "cogsAndFees": 564178.49,
+        "revenue": 773623.51,
+        "cogsAndFees": 573935.7,
         "logistics": 0.0,
         "marketing": 0.0,
-        "opex": 79449.49,
+        "opex": 80348.56,
         "depreciation": 399556.0,
         "other": -3287.38,
-        "grossMargin": 196702.39,
-        "afterLogistics": 196702.39,
-        "afterMarketing": 196702.39,
-        "operatingMargin": 117252.9,
-        "ebit": -282303.1,
-        "profit": -285590.48,
-        "grossMarginPct": 25.9,
+        "grossMargin": 199687.81,
+        "afterLogistics": 199687.81,
+        "afterMarketing": 199687.81,
+        "operatingMargin": 119339.25,
+        "ebit": -280216.75,
+        "profit": -283504.13,
+        "grossMarginPct": 25.8,
         "marketingPct": 0.0,
         "logisticsPct": 0.0,
         "operatingMarginPct": 15.4,
-        "profitPct": -37.5
+        "profitPct": -36.6
       },
       "cash": {
-        "cashOnAccounts": 16815647.6,
-        "unpaidInvoices": 330201.5,
-        "netCashPosition": 16485446.1,
-        "overdueInvoicesCount": 4,
-        "overdueInvoicesAmount": 43246.63,
+        "cashOnAccounts": 17363843.43,
+        "unpaidInvoices": 559844.19,
+        "netCashPosition": 16803999.24,
+        "overdueInvoicesCount": 10,
+        "overdueInvoicesAmount": 272889.32,
         "largestPayables": [
+          {
+            "code": "PF1643/2026",
+            "vendor": "Meta Platforms Ireland Limited",
+            "dueDate": "01.12.2026",
+            "amountTotal": 207223.79,
+            "amountDue": 207223.79,
+            "status": "3 dní PO SPLATNOSTI"
+          },
           {
             "code": "PF1641/2026",
             "vendor": "Zásilkovna s.r.o.",
             "dueDate": "07.12.2026",
             "amountTotal": 94469.61,
             "amountDue": 94469.61,
-            "status": "4 dní do splatnosti"
+            "status": "3 dní do splatnosti"
           },
           {
             "code": "PF1623/2026",
@@ -67,7 +75,7 @@
             "dueDate": "15.12.2026",
             "amountTotal": 62920.0,
             "amountDue": 62920.0,
-            "status": "12 dní do splatnosti"
+            "status": "11 dní do splatnosti"
           },
           {
             "code": "PF1624/2026",
@@ -75,7 +83,7 @@
             "dueDate": "08.12.2026",
             "amountTotal": 45000.0,
             "amountDue": 45000.0,
-            "status": "5 dní do splatnosti"
+            "status": "4 dní do splatnosti"
           },
           {
             "code": "PF1447/2026",
@@ -83,7 +91,7 @@
             "dueDate": "20.11.2026",
             "amountTotal": 39812.63,
             "amountDue": 39812.63,
-            "status": "13 dní PO SPLATNOSTI"
+            "status": "14 dní PO SPLATNOSTI"
           },
           {
             "code": "PF1629/2026",
@@ -91,7 +99,15 @@
             "dueDate": "07.12.2026",
             "amountTotal": 23885.0,
             "amountDue": 23885.0,
-            "status": "4 dní do splatnosti"
+            "status": "3 dní do splatnosti"
+          },
+          {
+            "code": "PF1642/2026",
+            "vendor": "Meta Platforms Ireland Limited",
+            "dueDate": "01.12.2026",
+            "amountTotal": 23180.34,
+            "amountDue": 23180.34,
+            "status": "3 dní PO SPLATNOSTI"
           },
           {
             "code": "PF1633/2026",
@@ -99,23 +115,7 @@
             "dueDate": "08.12.2026",
             "amountTotal": 15316.59,
             "amountDue": 15316.59,
-            "status": "5 dní do splatnosti"
-          },
-          {
-            "code": "PF1628/2026",
-            "vendor": "Pavel Minář",
-            "dueDate": "09.12.2026",
-            "amountTotal": 14883.74,
-            "amountDue": 14883.74,
-            "status": "6 dní do splatnosti"
-          },
-          {
-            "code": "PF1626/2026",
-            "vendor": "Rocketas s.r.o.",
-            "dueDate": "14.12.2026",
-            "amountTotal": 7865.0,
-            "amountDue": 7865.0,
-            "status": "11 dní do splatnosti"
+            "status": "4 dní do splatnosti"
           }
         ],
         "cashAccountsSource": {
@@ -133,15 +133,15 @@
               "accountCode": "221001",
               "accountLabel": "221001: 2901338673/2010 FIO CZK",
               "currency": "CZK: Česká koruna",
-              "balance": 4730972.04,
-              "includedBalance": 4730972.04
+              "balance": 4725672.4,
+              "includedBalance": 4725672.4
             },
             {
               "accountCode": "221115",
               "accountLabel": "221115: 131-3675980207/0100 KB CZK",
               "currency": "CZK: Česká koruna",
-              "balance": 2973536.36,
-              "includedBalance": 2973536.36
+              "balance": 3720826.52,
+              "includedBalance": 3720826.52
             },
             {
               "accountCode": "221118",
@@ -154,15 +154,15 @@
               "accountCode": "221002",
               "accountLabel": "221002: 131-1211280297/0100 KB EUR",
               "currency": "CZK: Česká koruna",
-              "balance": 1124561.68,
-              "includedBalance": 1124561.68
+              "balance": 1225176.03,
+              "includedBalance": 1225176.03
             },
             {
               "accountCode": "221111",
               "accountLabel": "221111: 107-164902 Czk THEPAY",
               "currency": "CZK: Česká koruna",
-              "balance": 456744.17,
-              "includedBalance": 456744.17
+              "balance": 162430.02,
+              "includedBalance": 162430.02
             },
             {
               "accountCode": "221117",
@@ -175,8 +175,8 @@
               "accountCode": "221005",
               "accountLabel": "221005: 2501338690/2010 FIO EUR",
               "currency": "CZK: Česká koruna",
-              "balance": 45157.74,
-              "includedBalance": 45157.74
+              "balance": 45062.85,
+              "includedBalance": 45062.85
             },
             {
               "accountCode": "211000",
@@ -301,10 +301,10 @@
     "wpj": {
       "ready": true,
       "message": "WPJ připojeno a ranní report je vygenerovaný.",
-      "orders": 211,
-      "revenueWithVat": 355596.47,
-      "averageOrderValue": 1685.29,
-      "problematicOrders": 3
+      "orders": 223,
+      "revenueWithVat": 376259.48,
+      "averageOrderValue": 1687.26,
+      "problematicOrders": 1
     }
   }
 }
