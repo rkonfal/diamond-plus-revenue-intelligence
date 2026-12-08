@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:13:01.199081+01:00",
+  "generatedAt": "2026-12-08T22:00:02.640915+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
@@ -14,25 +14,25 @@
       "label": "CZ",
       "inventory": {
         "items": 830,
-        "availableStockTotal": 309687,
-        "pendingStockTotal": 3861,
+        "availableStockTotal": 310371,
+        "pendingStockTotal": 1658,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
       "outbound": {
-        "items": 700,
-        "scannedPages": 7,
+        "items": 900,
+        "scannedPages": 9,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-12-06T21:05:01+01:00",
-        "newestTimestamp": "2026-12-08T10:10:06+01:00"
+        "oldestTimestamp": "2026-12-06T20:11:35+01:00",
+        "newestTimestamp": "2026-12-08T22:00:05+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
         "items": 681,
-        "availableStockTotal": 46445,
-        "pendingStockTotal": 208,
+        "availableStockTotal": 46354,
+        "pendingStockTotal": 119,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,8 +40,8 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-12-06T12:30:26+01:00",
-        "newestTimestamp": "2026-12-08T09:35:24+01:00"
+        "oldestTimestamp": "2026-12-06T18:58:14+01:00",
+        "newestTimestamp": "2026-12-08T21:55:16+01:00"
       }
     }
   },
@@ -55,7 +55,7 @@
   },
   "report": {
     "date": "2026-12-07",
-    "shipments": 617,
+    "shipments": 616,
     "alerts": [
       "1 problematických nebo stornovaných objednávek.",
       "4 včera prodaných produktů je teď na nízkém skladu.",
@@ -73,9 +73,9 @@
     "datedSkuCount": 327,
     "czSkuCount": 322,
     "skSkuCount": 309,
-    "datedRowCount": 718,
-    "czRowCount": 371,
-    "skRowCount": 347
+    "datedRowCount": 711,
+    "czRowCount": 365,
+    "skRowCount": 346
   },
   "storeExpiry": {
     "inputRows": 0,
@@ -92,11 +92,11 @@
     "sourceWarnings": 2
   },
   "pairing": {
-    "allCodes": 3168,
-    "pairedProducts": 360,
-    "onlyInWpj": 1741,
+    "allCodes": 3175,
+    "pairedProducts": 361,
+    "onlyInWpj": 1748,
     "onlyIn4px": 0,
-    "stockMismatch": 873,
+    "stockMismatch": 820,
     "lowAfterSales": 9,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
@@ -107,31 +107,31 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "12/2026",
-      "revenue": 2450969.31,
-      "cogsAndFees": 1743151.79,
-      "logistics": -546.4,
+      "revenue": 2728467.05,
+      "cogsAndFees": 1927708.36,
+      "logistics": 11117.29,
       "marketing": 0.0,
-      "opex": 98439.29,
+      "opex": 248233.45,
       "depreciation": 399556.0,
-      "other": 4924.32,
-      "grossMargin": 707817.52,
-      "afterLogistics": 708363.92,
-      "afterMarketing": 708363.92,
-      "operatingMargin": 609924.63,
-      "ebit": 210368.63,
-      "profit": 215292.95,
-      "grossMarginPct": 28.9,
+      "other": 36028.17,
+      "grossMargin": 800758.69,
+      "afterLogistics": 789641.4,
+      "afterMarketing": 789641.4,
+      "operatingMargin": 541407.95,
+      "ebit": 141851.95,
+      "profit": 177880.12,
+      "grossMarginPct": 29.3,
       "marketingPct": 0.0,
-      "logisticsPct": -0.0,
-      "operatingMarginPct": 24.9,
-      "profitPct": 8.8
+      "logisticsPct": 0.4,
+      "operatingMarginPct": 19.8,
+      "profitPct": 6.5
     },
     "cash": {
-      "cashOnAccounts": 16808814.97,
-      "unpaidInvoices": 1875040.67,
-      "netCashPosition": 14933774.3,
-      "overdueInvoicesCount": 7,
-      "overdueInvoicesAmount": 275288.76,
+      "cashOnAccounts": 16836195.55,
+      "unpaidInvoices": 2325505.23,
+      "netCashPosition": 14510690.32,
+      "overdueInvoicesCount": 4,
+      "overdueInvoicesAmount": 233737.13,
       "largestPayables": [
         {
           "code": "PF1661/2026",
@@ -158,6 +158,30 @@
           "status": "7 dní PO SPLATNOSTI"
         },
         {
+          "code": "PF1679/2026",
+          "vendor": "ISTA CORPORATION s.r.o.",
+          "dueDate": "14.12.2026",
+          "amountTotal": 202766.27,
+          "amountDue": 202766.27,
+          "status": "6 dní do splatnosti"
+        },
+        {
+          "code": "PF1673/2026",
+          "vendor": "wpj s.r.o.",
+          "dueDate": "22.12.2026",
+          "amountTotal": 145313.0,
+          "amountDue": 145313.0,
+          "status": "14 dní do splatnosti"
+        },
+        {
+          "code": "PF1680/2026",
+          "vendor": "ISTA CORPORATION s.r.o.",
+          "dueDate": "14.12.2026",
+          "amountTotal": 68633.46,
+          "amountDue": 68633.46,
+          "status": "6 dní do splatnosti"
+        },
+        {
           "code": "PF1623/2026",
           "vendor": "KODAP Ltm s.r.o.",
           "dueDate": "15.12.2026",
@@ -166,36 +190,12 @@
           "status": "7 dní do splatnosti"
         },
         {
-          "code": "PF1447/2026",
-          "vendor": "AG Experts s.r.o.",
-          "dueDate": "20.11.2026",
-          "amountTotal": 39812.63,
-          "amountDue": 39812.63,
-          "status": "18 dní PO SPLATNOSTI"
-        },
-        {
           "code": "PF1666/2026",
           "vendor": "Daktela s.r.o.",
           "dueDate": "14.12.2026",
           "amountTotal": 38092.7,
           "amountDue": 38092.7,
           "status": "6 dní do splatnosti"
-        },
-        {
-          "code": "PF1642/2026",
-          "vendor": "Meta Platforms Ireland Limited",
-          "dueDate": "01.12.2026",
-          "amountTotal": 23180.34,
-          "amountDue": 23180.34,
-          "status": "7 dní PO SPLATNOSTI"
-        },
-        {
-          "code": "Z0098/2026",
-          "vendor": "ORLEN Unipetrol RPA s.r.o.",
-          "dueDate": "16.12.2026",
-          "amountTotal": 19243.91,
-          "amountDue": 19243.91,
-          "status": "8 dní do splatnosti"
         }
       ],
       "cashAccountsSource": {
@@ -206,8 +206,8 @@
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 5496400.6,
-            "includedBalance": 5496400.6
+            "balance": 5513503.7,
+            "includedBalance": 5513503.7
           },
           {
             "accountCode": "221119",
@@ -220,8 +220,8 @@
             "accountCode": "221115",
             "accountLabel": "221115: 131-3675980207/0100 KB CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 3599893.99,
-            "includedBalance": 3599893.99
+            "balance": 3603974.99,
+            "includedBalance": 3603974.99
           },
           {
             "accountCode": "221118",
@@ -234,8 +234,8 @@
             "accountCode": "221111",
             "accountLabel": "221111: 107-164902 Czk THEPAY",
             "currency": "CZK: Česká koruna",
-            "balance": 162430.02,
-            "includedBalance": 162430.02
+            "balance": 162730.02,
+            "includedBalance": 162730.02
           },
           {
             "accountCode": "221117",
@@ -248,8 +248,8 @@
             "accountCode": "221005",
             "accountLabel": "221005: 2501338690/2010 FIO EUR",
             "currency": "CZK: Česká koruna",
-            "balance": 65381.95,
-            "includedBalance": 65381.95
+            "balance": 71278.43,
+            "includedBalance": 71278.43
           },
           {
             "accountCode": "211000",
@@ -387,7 +387,7 @@
       "performanceSpend": 0.0,
       "brandSpend": 0.0,
       "totalSpend": 0.0,
-      "revenue": 2450969.31,
+      "revenue": 2728467.05,
       "spendShareOfRevenuePct": 0.0
     },
     "topSupplier": null
@@ -403,22 +403,22 @@
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 39224012.0,
-      "novicePartners": 28,
+      "networkRevenueCzkEquiv": 39292255.0,
+      "novicePartners": 29,
       "networkPartners": 50,
       "noviceOrders": 0.0,
-      "networkOrders": 23774.0,
+      "networkOrders": 23814.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5433.0,
+      "networkOrderingCustomers": 5439.0,
       "topNovicePartner": {
-        "partnerCode": "xgn01b",
-        "partnerName": "vlckova.martina@centrum.cz",
+        "partnerCode": "pr6qy8",
+        "partnerName": "m.postrihacova@icloud.com",
         "revenueCzkEquiv": 0.0
       },
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 10860949.0
+        "revenueCzkEquiv": 10882781.0
       }
     }
   },
