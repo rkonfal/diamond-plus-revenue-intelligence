@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:27:29.806485+01:00",
+  "generatedAt": "2026-12-09T22:37:12.276855+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
@@ -14,25 +14,25 @@
       "label": "CZ",
       "inventory": {
         "items": 830,
-        "availableStockTotal": 309679,
-        "pendingStockTotal": 2004,
+        "availableStockTotal": 307313,
+        "pendingStockTotal": 1758,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
       "outbound": {
-        "items": 300,
-        "scannedPages": 3,
+        "items": 600,
+        "scannedPages": 6,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-12-07T23:15:04+01:00",
-        "newestTimestamp": "2026-12-09T07:25:04+01:00"
+        "oldestTimestamp": "2026-12-07T21:20:07+01:00",
+        "newestTimestamp": "2026-12-09T22:35:04+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
         "items": 681,
-        "availableStockTotal": 46326,
-        "pendingStockTotal": 133,
+        "availableStockTotal": 45802,
+        "pendingStockTotal": 251,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,8 +40,8 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-12-06T19:40:57+01:00",
-        "newestTimestamp": "2026-12-08T22:10:16+01:00"
+        "oldestTimestamp": "2026-12-07T10:25:21+01:00",
+        "newestTimestamp": "2026-12-09T21:50:18+01:00"
       }
     }
   },
@@ -59,22 +59,22 @@
     "alerts": [
       "1 problematických nebo stornovaných objednávek.",
       "10 skladových pozic je v mínusu.",
-      "10 A produktů je v kritickém riziku výpadku.",
+      "11 A produktů je v kritickém riziku výpadku.",
       "V top expiracích je aspoň jedna položka do 30 dnů."
     ],
     "priorities": [
-      "Prověřit A produkty v riziku výpadku (10 SKU): 30115, 57010, 25106.",
+      "Prověřit A produkty v riziku výpadku (11 SKU): 30115, 57010, 25106.",
       "Projít 1 problematických nebo stornovaných objednávek z včerejška.",
       "Projít nejbližší expirace v 4PX a rozhodnout o doprodeji nebo přesunu zásoby."
     ]
   },
   "expiries": {
-    "datedSkuCount": 327,
-    "czSkuCount": 322,
-    "skSkuCount": 309,
-    "datedRowCount": 711,
-    "czRowCount": 365,
-    "skRowCount": 346
+    "datedSkuCount": 328,
+    "czSkuCount": 323,
+    "skSkuCount": 310,
+    "datedRowCount": 715,
+    "czRowCount": 370,
+    "skRowCount": 345
   },
   "storeExpiry": {
     "inputRows": 0,
@@ -91,11 +91,11 @@
     "sourceWarnings": 2
   },
   "pairing": {
-    "allCodes": 3175,
-    "pairedProducts": 361,
-    "onlyInWpj": 1748,
+    "allCodes": 3181,
+    "pairedProducts": 362,
+    "onlyInWpj": 1753,
     "onlyIn4px": 0,
-    "stockMismatch": 839,
+    "stockMismatch": 833,
     "lowAfterSales": 2,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
@@ -106,29 +106,29 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "12/2026",
-      "revenue": 2766354.41,
-      "cogsAndFees": 1951497.71,
+      "revenue": 3117535.05,
+      "cogsAndFees": 2243450.49,
       "logistics": 11117.29,
       "marketing": 0.0,
       "opex": 248233.45,
       "depreciation": 399556.0,
       "other": 36028.17,
-      "grossMargin": 814856.7,
-      "afterLogistics": 803739.41,
-      "afterMarketing": 803739.41,
-      "operatingMargin": 555505.96,
-      "ebit": 155949.96,
-      "profit": 191978.13,
-      "grossMarginPct": 29.5,
+      "grossMargin": 874084.56,
+      "afterLogistics": 862967.27,
+      "afterMarketing": 862967.27,
+      "operatingMargin": 614733.82,
+      "ebit": 215177.82,
+      "profit": 251205.99,
+      "grossMarginPct": 28.0,
       "marketingPct": 0.0,
       "logisticsPct": 0.4,
-      "operatingMarginPct": 20.1,
-      "profitPct": 6.9
+      "operatingMarginPct": 19.7,
+      "profitPct": 8.1
     },
     "cash": {
-      "cashOnAccounts": 16871390.17,
+      "cashOnAccounts": 16869905.01,
       "unpaidInvoices": 2325505.23,
-      "netCashPosition": 14545884.94,
+      "netCashPosition": 14544399.78,
       "overdueInvoicesCount": 4,
       "overdueInvoicesAmount": 233737.13,
       "largestPayables": [
@@ -205,8 +205,8 @@
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 5542888.7,
-            "includedBalance": 5542888.7
+            "balance": 5541403.54,
+            "includedBalance": 5541403.54
           },
           {
             "accountCode": "221119",
@@ -386,7 +386,7 @@
       "performanceSpend": 0.0,
       "brandSpend": 0.0,
       "totalSpend": 0.0,
-      "revenue": 2766354.41,
+      "revenue": 3117535.05,
       "spendShareOfRevenuePct": 0.0
     },
     "topSupplier": null
@@ -402,22 +402,22 @@
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 39296862.0,
+      "networkRevenueCzkEquiv": 39387075.0,
       "novicePartners": 30,
       "networkPartners": 50,
       "noviceOrders": 0.0,
-      "networkOrders": 23817.0,
+      "networkOrders": 23889.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5440.0,
+      "networkOrderingCustomers": 5451.0,
       "topNovicePartner": {
-        "partnerCode": "xgn01b",
-        "partnerName": "vlckova.martina@centrum.cz",
+        "partnerCode": "45e50v",
+        "partnerName": "jskrbkova@seznam.cz",
         "revenueCzkEquiv": 0.0
       },
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 10885996.0
+        "revenueCzkEquiv": 10923033.0
       }
     }
   },
@@ -513,22 +513,22 @@
     "status": "ok",
     "summary": {
       "windowDays": 90,
-      "twistoBatchCount": 17,
-      "twistoPaidBatchCount": 17,
-      "bankTwistoTransactionCount": 17,
-      "matchedBatchCount": 17,
+      "twistoBatchCount": 18,
+      "twistoPaidBatchCount": 18,
+      "bankTwistoTransactionCount": 18,
+      "matchedBatchCount": 18,
       "unmatchedBatchCount": 0,
       "unmatchedBankTransactions": 0,
-      "twistoPaidAmount": 106573.0,
-      "twistoMatchedAmount": 106573.0,
-      "bankReceivedAmount": 106573.0,
+      "twistoPaidAmount": 109692.0,
+      "twistoMatchedAmount": 109692.0,
+      "bankReceivedAmount": 109692.0,
       "openBatchAmount": 0,
       "bankVsTwistoDelta": 0.0,
       "wpjTwistoOrderCount": 4,
       "wpjTwistoOrderAmount": 11609.0,
-      "twistoOrderAmount": 809074.0,
-      "historicalMatchedBatchAmount": 106573.0,
-      "wpjVsTwistoOrderDelta": -797465.0,
+      "twistoOrderAmount": 812193.0,
+      "historicalMatchedBatchAmount": 109692.0,
+      "wpjVsTwistoOrderDelta": -800584.0,
       "oldestOpenBatchDays": null
     },
     "source": {
