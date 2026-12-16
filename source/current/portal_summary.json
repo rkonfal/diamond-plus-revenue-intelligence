@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:00:06.105086+01:00",
+  "generatedAt": "2026-12-16T22:38:17.360470+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
@@ -14,25 +14,25 @@
       "label": "CZ",
       "inventory": {
         "items": 831,
-        "availableStockTotal": 294712,
-        "pendingStockTotal": 610,
+        "availableStockTotal": 292112,
+        "pendingStockTotal": 1957,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
       "outbound": {
-        "items": 700,
-        "scannedPages": 7,
+        "items": 800,
+        "scannedPages": 8,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-12-14T20:30:06+01:00",
-        "newestTimestamp": "2026-12-16T16:00:03+01:00"
+        "oldestTimestamp": "2026-12-14T21:15:04+01:00",
+        "newestTimestamp": "2026-12-16T22:30:03+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
         "items": 682,
-        "availableStockTotal": 44353,
-        "pendingStockTotal": 42,
+        "availableStockTotal": 44484,
+        "pendingStockTotal": 222,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,8 +40,8 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-12-14T14:05:24+01:00",
-        "newestTimestamp": "2026-12-16T15:50:24+01:00"
+        "oldestTimestamp": "2026-12-14T18:15:15+01:00",
+        "newestTimestamp": "2026-12-16T22:30:17+01:00"
       }
     }
   },
@@ -73,8 +73,8 @@
     "datedSkuCount": 323,
     "czSkuCount": 317,
     "skSkuCount": 303,
-    "datedRowCount": 681,
-    "czRowCount": 350,
+    "datedRowCount": 684,
+    "czRowCount": 353,
     "skRowCount": 331
   },
   "storeExpiry": {
@@ -93,10 +93,10 @@
   },
   "pairing": {
     "allCodes": 3189,
-    "pairedProducts": 359,
-    "onlyInWpj": 1763,
+    "pairedProducts": 360,
+    "onlyInWpj": 1762,
     "onlyIn4px": 0,
-    "stockMismatch": 752,
+    "stockMismatch": 821,
     "lowAfterSales": 6,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
@@ -107,29 +107,29 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "12/2026",
-      "revenue": 5849263.45,
-      "cogsAndFees": 4564619.88,
+      "revenue": 6004799.91,
+      "cogsAndFees": 4683988.63,
       "logistics": 38985.1,
-      "marketing": 434077.47,
+      "marketing": 203673.34,
       "opex": 312521.35,
       "depreciation": 399556.0,
       "other": 34873.1,
-      "grossMargin": 1284643.57,
-      "afterLogistics": 1245658.47,
-      "afterMarketing": 811581.0,
-      "operatingMargin": 499059.65,
-      "ebit": 99503.65,
-      "profit": 134376.75,
+      "grossMargin": 1320811.28,
+      "afterLogistics": 1281826.18,
+      "afterMarketing": 1078152.84,
+      "operatingMargin": 765631.49,
+      "ebit": 366075.49,
+      "profit": 400948.59,
       "grossMarginPct": 22.0,
-      "marketingPct": 7.4,
-      "logisticsPct": 0.7,
-      "operatingMarginPct": 8.5,
-      "profitPct": 2.3
+      "marketingPct": 3.4,
+      "logisticsPct": 0.6,
+      "operatingMarginPct": 12.8,
+      "profitPct": 6.7
     },
     "cash": {
-      "cashOnAccounts": 17922799.89,
+      "cashOnAccounts": 17978530.89,
       "unpaidInvoices": 2006812.25,
-      "netCashPosition": 15915987.64,
+      "netCashPosition": 15971718.64,
       "overdueInvoicesCount": 3,
       "overdueInvoicesAmount": 230599.13,
       "largestPayables": [
@@ -213,8 +213,8 @@
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 2630221.93,
-            "includedBalance": 2630221.93
+            "balance": 2685952.93,
+            "includedBalance": 2685952.93
           },
           {
             "accountCode": "221118",
@@ -384,11 +384,11 @@
     "message": "Marketing se skládá z live ABRA reportu a aktuálních položek z účetního deníku. Přímé platformy přes API: Sklik, Meta Ads, Google Ads, Ecomail, Affiliate.",
     "currentMonth": {
       "label": "12/2026",
-      "performanceSpend": 234077.47,
+      "performanceSpend": 3673.34,
       "brandSpend": 200000.0,
-      "totalSpend": 434077.47,
-      "revenue": 5849263.45,
-      "spendShareOfRevenuePct": 7.4
+      "totalSpend": 203673.34,
+      "revenue": 6004799.91,
+      "spendShareOfRevenuePct": 3.4
     },
     "topSupplier": {
       "name": "Selfcareacademy s.r.o.",
@@ -406,22 +406,22 @@
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 40186821.0,
+      "networkRevenueCzkEquiv": 40231108.0,
       "novicePartners": 32,
       "networkPartners": 50,
       "noviceOrders": 1.0,
-      "networkOrders": 24432.0,
+      "networkOrders": 24469.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5513.0,
+      "networkOrderingCustomers": 5521.0,
       "topNovicePartner": {
-        "partnerCode": "4t7i2a",
-        "partnerName": "jitka.haslerova@seznam.cz",
+        "partnerCode": "ubj6dv",
+        "partnerName": "mtesakova@seznam.cz",
         "revenueCzkEquiv": 0.0
       },
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 11202411.0
+        "revenueCzkEquiv": 11213936.0
       }
     }
   },
