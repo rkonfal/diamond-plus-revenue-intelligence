@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T08:18:02.896858+01:00",
+  "generatedAt": "2026-12-16T04:28:32.836630+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
     "reportWindow": {
-      "from": "2026-12-14T00:00:01+01:00",
-      "to": "2026-12-15T00:00:00+01:00"
+      "from": "2026-12-15T00:00:01+01:00",
+      "to": "2026-12-16T00:00:00+01:00"
     }
   },
   "warnings": [],
@@ -13,9 +13,9 @@
     "cz": {
       "label": "CZ",
       "inventory": {
-        "items": 830,
-        "availableStockTotal": 294348,
-        "pendingStockTotal": 3686,
+        "items": 831,
+        "availableStockTotal": 294851,
+        "pendingStockTotal": 2690,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -23,16 +23,16 @@
         "items": 500,
         "scannedPages": 5,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-12-13T21:35:07+01:00",
-        "newestTimestamp": "2026-12-15T08:15:05+01:00"
+        "oldestTimestamp": "2026-12-14T20:20:09+01:00",
+        "newestTimestamp": "2026-12-16T00:40:05+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
-        "items": 681,
-        "availableStockTotal": 44166,
-        "pendingStockTotal": 416,
+        "items": 682,
+        "availableStockTotal": 44448,
+        "pendingStockTotal": 268,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,32 +40,32 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-12-12T06:30:16+01:00",
-        "newestTimestamp": "2026-12-15T07:25:15+01:00"
+        "oldestTimestamp": "2026-12-13T22:40:24+01:00",
+        "newestTimestamp": "2026-12-16T00:10:17+01:00"
       }
     }
   },
   "wpJ": {
     "ready": true,
     "message": "WPJ připojeno a ranní report je vygenerovaný.",
-    "orders": 488,
-    "revenueWithVat": 755636.37,
-    "averageOrderValue": 1548.44,
-    "problematicOrders": 2
+    "orders": 463,
+    "revenueWithVat": 701443.89,
+    "averageOrderValue": 1515.0,
+    "problematicOrders": 5
   },
   "report": {
-    "date": "2026-12-14",
-    "shipments": 480,
+    "date": "2026-12-15",
+    "shipments": 450,
     "alerts": [
-      "2 problematických nebo stornovaných objednávek.",
-      "3 včera prodaných produktů je teď na nízkém skladu.",
+      "5 problematických nebo stornovaných objednávek.",
+      "5 včera prodaných produktů je teď na nízkém skladu.",
       "10 skladových pozic je v mínusu.",
       "13 A produktů je v kritickém riziku výpadku."
     ],
     "priorities": [
       "Prověřit A produkty v riziku výpadku (13 SKU): 57010, 30115, 25106.",
-      "Dohlédnout POP00012 (Spokojený spánek, porcovaná směs, 30 g), aktuálně 2 ks.",
-      "Projít 2 problematických nebo stornovaných objednávek z včerejška.",
+      "Dohlédnout 44402-1 (Fytogel na nohy Slaviton), aktuálně 0 ks.",
+      "Projít 5 problematických nebo stornovaných objednávek z včerejška.",
       "Projít nejbližší expirace v 4PX a rozhodnout o doprodeji nebo přesunu zásoby."
     ]
   },
@@ -74,8 +74,8 @@
     "czSkuCount": 317,
     "skSkuCount": 304,
     "datedRowCount": 683,
-    "czRowCount": 349,
-    "skRowCount": 334
+    "czRowCount": 350,
+    "skRowCount": 333
   },
   "storeExpiry": {
     "inputRows": 0,
@@ -92,12 +92,12 @@
     "sourceWarnings": 2
   },
   "pairing": {
-    "allCodes": 3184,
-    "pairedProducts": 356,
+    "allCodes": 3186,
+    "pairedProducts": 359,
     "onlyInWpj": 1761,
     "onlyIn4px": 0,
-    "stockMismatch": 863,
-    "lowAfterSales": 4,
+    "stockMismatch": 858,
+    "lowAfterSales": 6,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
   },
@@ -107,29 +107,29 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "12/2026",
-      "revenue": 5086081.96,
-      "cogsAndFees": 3828693.17,
+      "revenue": 5574806.37,
+      "cogsAndFees": 4307308.1,
       "logistics": 11117.29,
       "marketing": 434077.47,
       "opex": 290681.56,
       "depreciation": 399556.0,
       "other": 34907.05,
-      "grossMargin": 1257388.79,
-      "afterLogistics": 1246271.5,
-      "afterMarketing": 812194.03,
-      "operatingMargin": 521512.47,
-      "ebit": 121956.47,
-      "profit": 156863.52,
-      "grossMarginPct": 24.7,
-      "marketingPct": 8.5,
+      "grossMargin": 1267498.27,
+      "afterLogistics": 1256380.98,
+      "afterMarketing": 822303.51,
+      "operatingMargin": 531621.95,
+      "ebit": 132065.95,
+      "profit": 166973.0,
+      "grossMarginPct": 22.7,
+      "marketingPct": 7.8,
       "logisticsPct": 0.2,
-      "operatingMarginPct": 10.3,
-      "profitPct": 3.1
+      "operatingMarginPct": 9.5,
+      "profitPct": 3.0
     },
     "cash": {
-      "cashOnAccounts": 17657928.87,
-      "unpaidInvoices": 2916776.13,
-      "netCashPosition": 14741152.74,
+      "cashOnAccounts": 17842398.97,
+      "unpaidInvoices": 1967801.66,
+      "netCashPosition": 15874597.31,
       "overdueInvoicesCount": 4,
       "overdueInvoicesAmount": 231056.6,
       "largestPayables": [
@@ -139,15 +139,7 @@
           "dueDate": "30.12.2026",
           "amountTotal": 971660.91,
           "amountDue": 971660.91,
-          "status": "15 dní do splatnosti"
-        },
-        {
-          "code": "PF1695/2026",
-          "vendor": "Česká pošta, s.p., Odštěpný závod Balíkové služby",
-          "dueDate": "28.12.2026",
-          "amountTotal": 777718.92,
-          "amountDue": 777718.92,
-          "status": "13 dní do splatnosti"
+          "status": "14 dní do splatnosti"
         },
         {
           "code": "PF1660/2026",
@@ -155,7 +147,7 @@
           "dueDate": "30.12.2026",
           "amountTotal": 457170.4,
           "amountDue": 457170.4,
-          "status": "15 dní do splatnosti"
+          "status": "14 dní do splatnosti"
         },
         {
           "code": "PF1692/2026",
@@ -163,7 +155,7 @@
           "dueDate": "16.12.2026",
           "amountTotal": 242000.0,
           "amountDue": 242000.0,
-          "status": "1 dní do splatnosti"
+          "status": "splatné dnes"
         },
         {
           "code": "PF1643/2026",
@@ -171,15 +163,7 @@
           "dueDate": "01.12.2026",
           "amountTotal": 207223.79,
           "amountDue": 207223.79,
-          "status": "14 dní PO SPLATNOSTI"
-        },
-        {
-          "code": "PF1673/2026",
-          "vendor": "wpj s.r.o.",
-          "dueDate": "22.12.2026",
-          "amountTotal": 145313.0,
-          "amountDue": 145313.0,
-          "status": "7 dní do splatnosti"
+          "status": "15 dní PO SPLATNOSTI"
         },
         {
           "code": "PF1696/2026",
@@ -187,7 +171,7 @@
           "dueDate": "17.12.2026",
           "amountTotal": 28811.72,
           "amountDue": 28811.72,
-          "status": "2 dní do splatnosti"
+          "status": "1 dní do splatnosti"
         },
         {
           "code": "PF1693/2026",
@@ -195,7 +179,23 @@
           "dueDate": "16.12.2026",
           "amountTotal": 24376.66,
           "amountDue": 24376.66,
-          "status": "1 dní do splatnosti"
+          "status": "splatné dnes"
+        },
+        {
+          "code": "PF1642/2026",
+          "vendor": "Meta Platforms Ireland Limited",
+          "dueDate": "01.12.2026",
+          "amountTotal": 23180.34,
+          "amountDue": 23180.34,
+          "status": "15 dní PO SPLATNOSTI"
+        },
+        {
+          "code": "PF1682/2026",
+          "vendor": "Kooperativa pojišťovna, a.s., Vienna Insurance Group",
+          "dueDate": "14.02.2027",
+          "amountTotal": 12117.0,
+          "amountDue": 12117.0,
+          "status": "60 dní do splatnosti"
         }
       ],
       "cashAccountsSource": {
@@ -210,18 +210,18 @@
             "includedBalance": 11645059.12
           },
           {
+            "accountCode": "221001",
+            "accountLabel": "221001: 2901338673/2010 FIO CZK",
+            "currency": "CZK: Česká koruna",
+            "balance": 2554853.71,
+            "includedBalance": 2554853.71
+          },
+          {
             "accountCode": "221118",
             "accountLabel": "221118: JT banka",
             "currency": "CZK: Česká koruna",
             "balance": 2500000.0,
             "includedBalance": 2500000.0
-          },
-          {
-            "accountCode": "221001",
-            "accountLabel": "221001: 2901338673/2010 FIO CZK",
-            "currency": "CZK: Česká koruna",
-            "balance": 2375302.71,
-            "includedBalance": 2375302.71
           },
           {
             "accountCode": "221111",
@@ -234,8 +234,8 @@
             "accountCode": "221005",
             "accountLabel": "221005: 2501338690/2010 FIO EUR",
             "currency": "CZK: Česká koruna",
-            "balance": 118223.72,
-            "includedBalance": 118223.72
+            "balance": 123142.82,
+            "includedBalance": 123142.82
           },
           {
             "accountCode": "221112",
@@ -387,8 +387,8 @@
       "performanceSpend": 234077.47,
       "brandSpend": 200000.0,
       "totalSpend": 434077.47,
-      "revenue": 5086081.96,
-      "spendShareOfRevenuePct": 8.5
+      "revenue": 5574806.37,
+      "spendShareOfRevenuePct": 7.8
     },
     "topSupplier": {
       "name": "Selfcareacademy s.r.o.",
@@ -401,27 +401,27 @@
     "message": "Affiliate přehled se skládá přímo z živých API endpointů affiliate portálu, bez závislosti na HTML exportech.",
     "period": {
       "dateFrom": "2026-10-01",
-      "dateTo": "2026-12-15",
-      "label": "2026-10-01 až 2026-12-15"
+      "dateTo": "2026-12-16",
+      "label": "2026-10-01 až 2026-12-16"
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 39963753.0,
+      "networkRevenueCzkEquiv": 40102959.0,
       "novicePartners": 31,
       "networkPartners": 50,
       "noviceOrders": 1.0,
-      "networkOrders": 24266.0,
+      "networkOrders": 24368.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5493.0,
+      "networkOrderingCustomers": 5507.0,
       "topNovicePartner": {
-        "partnerCode": "45e50v",
-        "partnerName": "jskrbkova@seznam.cz",
+        "partnerCode": "ubj6dv",
+        "partnerName": "mtesakova@seznam.cz",
         "revenueCzkEquiv": 0.0
       },
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 11124952.0
+        "revenueCzkEquiv": 11178466.0
       }
     }
   },
@@ -440,75 +440,75 @@
     "currentMonth": {
       "label": "12/2026",
       "dateFrom": "2026-12-01",
-      "dateTo": "2026-12-14",
-      "activeUsers": 23145,
-      "sessions": 89047,
-      "engagedSessions": 65311,
-      "screenPageViews": 410415,
-      "ecommercePurchases": 3990.0,
-      "purchaseRevenue": 4844985.45,
-      "averageSessionDuration": 231.88,
-      "bounceRatePct": 0.27,
-      "engagementRatePct": 73.34,
-      "purchaseRatePct": 4.48,
-      "revenuePerSession": 54.41
+      "dateTo": "2026-12-15",
+      "activeUsers": 24073,
+      "sessions": 93910,
+      "engagedSessions": 69509,
+      "screenPageViews": 445450,
+      "ecommercePurchases": 4431.0,
+      "purchaseRevenue": 5327891.03,
+      "averageSessionDuration": 238.33,
+      "bounceRatePct": 0.26,
+      "engagementRatePct": 74.02,
+      "purchaseRatePct": 4.72,
+      "revenuePerSession": 56.73
     },
     "last7days": {
       "label": "last7days",
-      "dateFrom": "2026-12-08",
-      "dateTo": "2026-12-14",
-      "activeUsers": 14418,
-      "sessions": 46426,
-      "engagedSessions": 33500,
-      "screenPageViews": 199612,
-      "ecommercePurchases": 1958.0,
-      "purchaseRevenue": 2450922.2,
-      "averageSessionDuration": 211.16,
-      "bounceRatePct": 0.28,
-      "engagementRatePct": 72.16,
-      "purchaseRatePct": 4.22,
-      "revenuePerSession": 52.79
+      "dateFrom": "2026-12-09",
+      "dateTo": "2026-12-15",
+      "activeUsers": 14188,
+      "sessions": 46044,
+      "engagedSessions": 34305,
+      "screenPageViews": 205125,
+      "ecommercePurchases": 2148.0,
+      "purchaseRevenue": 2586151.3,
+      "averageSessionDuration": 218.05,
+      "bounceRatePct": 0.26,
+      "engagementRatePct": 74.5,
+      "purchaseRatePct": 4.67,
+      "revenuePerSession": 56.17
     },
     "topChannel7d": {
-      "sessions": 9791.0,
-      "activeUsers": 3489.0,
-      "engagedSessions": 7162.0,
-      "ecommercePurchases": 616.0,
-      "purchaseRevenue": 755610.15,
+      "sessions": 9973.0,
+      "activeUsers": 3466.0,
+      "engagedSessions": 7394.0,
+      "ecommercePurchases": 670.0,
+      "purchaseRevenue": 791645.04,
       "channel": "Paid Search",
-      "purchaseRatePct": 6.29,
-      "revenuePerSession": 77.17
+      "purchaseRatePct": 6.72,
+      "revenuePerSession": 79.38
     },
     "countries7d": [
       {
         "country": "Czechia",
-        "activeUsers": 11782.0,
-        "ecommercePurchases": 1789.0,
-        "purchaseRevenue": 2406912.33
+        "activeUsers": 11847.0,
+        "ecommercePurchases": 1958.0,
+        "purchaseRevenue": 2540860.09
       },
       {
         "country": "Slovakia",
-        "activeUsers": 1143.0,
-        "ecommercePurchases": 144.0,
-        "purchaseRevenue": 10343.88
+        "activeUsers": 1184.0,
+        "ecommercePurchases": 160.0,
+        "purchaseRevenue": 11134.72
       },
       {
         "country": "United States",
-        "activeUsers": 1004.0,
+        "activeUsers": 746.0,
         "ecommercePurchases": 0.0,
         "purchaseRevenue": 0.0
       },
       {
         "country": "Netherlands",
-        "activeUsers": 345.0,
+        "activeUsers": 187.0,
         "ecommercePurchases": 0.0,
         "purchaseRevenue": 0.0
       },
       {
         "country": "Ireland",
-        "activeUsers": 293.0,
-        "ecommercePurchases": 0.0,
-        "purchaseRevenue": 0.0
+        "activeUsers": 162.0,
+        "ecommercePurchases": 1.0,
+        "purchaseRevenue": 1257.0
       }
     ]
   },
@@ -545,8 +545,8 @@
         "accountId": "2901338673",
         "bankId": "2010",
         "currency": "CZK",
-        "dateStart": "2026-09-16+0200",
-        "dateEnd": "2026-12-15+0100"
+        "dateStart": "2026-09-17+0200",
+        "dateEnd": "2026-12-16+0100"
       },
       "wpj": {
         "status": "ok",
