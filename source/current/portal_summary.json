@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:20:17.195273+01:00",
+  "generatedAt": "2026-12-17T10:13:36.017531+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
@@ -14,25 +14,25 @@
       "label": "CZ",
       "inventory": {
         "items": 831,
-        "availableStockTotal": 291728,
-        "pendingStockTotal": 2149,
+        "availableStockTotal": 298688,
+        "pendingStockTotal": 2042,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
       "outbound": {
-        "items": 400,
-        "scannedPages": 4,
+        "items": 500,
+        "scannedPages": 5,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-12-15T21:50:02+01:00",
-        "newestTimestamp": "2026-12-17T01:55:05+01:00"
+        "oldestTimestamp": "2026-12-15T21:00:03+01:00",
+        "newestTimestamp": "2026-12-17T10:10:02+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
         "items": 682,
-        "availableStockTotal": 44414,
-        "pendingStockTotal": 257,
+        "availableStockTotal": 45628,
+        "pendingStockTotal": 112,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,8 +40,8 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-12-14T18:45:16+01:00",
-        "newestTimestamp": "2026-12-17T01:00:21+01:00"
+        "oldestTimestamp": "2026-12-14T20:50:19+01:00",
+        "newestTimestamp": "2026-12-17T10:15:22+01:00"
       }
     }
   },
@@ -51,13 +51,13 @@
     "orders": 399,
     "revenueWithVat": 594531.87,
     "averageOrderValue": 1490.05,
-    "problematicOrders": 2
+    "problematicOrders": 3
   },
   "report": {
     "date": "2026-12-16",
-    "shipments": 390,
+    "shipments": 394,
     "alerts": [
-      "2 problematických nebo stornovaných objednávek.",
+      "3 problematických nebo stornovaných objednávek.",
       "3 včera prodaných produktů je teď na nízkém skladu.",
       "10 skladových pozic je v mínusu.",
       "13 A produktů je v kritickém riziku výpadku."
@@ -65,17 +65,17 @@
     "priorities": [
       "Prověřit A produkty v riziku výpadku (13 SKU): 57010, 30115, 25106.",
       "Dohlédnout 14602/1 (Krém na oči s mucinem hlemýžďů - 1 sáček), aktuálně 0 ks.",
-      "Projít 2 problematických nebo stornovaných objednávek z včerejška.",
+      "Projít 3 problematických nebo stornovaných objednávek z včerejška.",
       "Projít nejbližší expirace v 4PX a rozhodnout o doprodeji nebo přesunu zásoby."
     ]
   },
   "expiries": {
     "datedSkuCount": 323,
     "czSkuCount": 317,
-    "skSkuCount": 303,
+    "skSkuCount": 302,
     "datedRowCount": 684,
-    "czRowCount": 353,
-    "skRowCount": 331
+    "czRowCount": 349,
+    "skRowCount": 335
   },
   "storeExpiry": {
     "inputRows": 0,
@@ -96,7 +96,7 @@
     "pairedProducts": 360,
     "onlyInWpj": 1762,
     "onlyIn4px": 0,
-    "stockMismatch": 834,
+    "stockMismatch": 814,
     "lowAfterSales": 4,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
@@ -107,29 +107,29 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "12/2026",
-      "revenue": 6024999.53,
-      "cogsAndFees": 4697127.84,
+      "revenue": 6125928.1,
+      "cogsAndFees": 4776732.28,
       "logistics": 38985.1,
       "marketing": 203673.34,
       "opex": 312521.35,
       "depreciation": 399556.0,
-      "other": 34873.1,
-      "grossMargin": 1327871.69,
-      "afterLogistics": 1288886.59,
-      "afterMarketing": 1085213.25,
-      "operatingMargin": 772691.9,
-      "ebit": 373135.9,
-      "profit": 408009.0,
+      "other": 34872.49,
+      "grossMargin": 1349195.82,
+      "afterLogistics": 1310210.72,
+      "afterMarketing": 1106537.38,
+      "operatingMargin": 794016.03,
+      "ebit": 394460.03,
+      "profit": 429332.52,
       "grossMarginPct": 22.0,
-      "marketingPct": 3.4,
+      "marketingPct": 3.3,
       "logisticsPct": 0.6,
-      "operatingMarginPct": 12.8,
-      "profitPct": 6.8
+      "operatingMarginPct": 13.0,
+      "profitPct": 7.0
     },
     "cash": {
-      "cashOnAccounts": 18017244.35,
+      "cashOnAccounts": 18055710.33,
       "unpaidInvoices": 2006812.25,
-      "netCashPosition": 16010432.1,
+      "netCashPosition": 16048898.08,
       "overdueInvoicesCount": 5,
       "overdueInvoicesAmount": 496975.79,
       "largestPayables": [
@@ -213,8 +213,8 @@
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 2723763.93,
-            "includedBalance": 2723763.93
+            "balance": 2759297.93,
+            "includedBalance": 2759297.93
           },
           {
             "accountCode": "221118",
@@ -234,8 +234,8 @@
             "accountCode": "221005",
             "accountLabel": "221005: 2501338690/2010 FIO EUR",
             "currency": "CZK: Česká koruna",
-            "balance": 129077.98,
-            "includedBalance": 129077.98
+            "balance": 132009.96,
+            "includedBalance": 132009.96
           },
           {
             "accountCode": "221112",
@@ -387,8 +387,8 @@
       "performanceSpend": 3673.34,
       "brandSpend": 200000.0,
       "totalSpend": 203673.34,
-      "revenue": 6024999.53,
-      "spendShareOfRevenuePct": 3.4
+      "revenue": 6125928.1,
+      "spendShareOfRevenuePct": 3.3
     },
     "topSupplier": {
       "name": "Selfcareacademy s.r.o.",
@@ -406,22 +406,22 @@
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 40239463.0,
+      "networkRevenueCzkEquiv": 40269349.0,
       "novicePartners": 32,
       "networkPartners": 50,
       "noviceOrders": 1.0,
-      "networkOrders": 24476.0,
+      "networkOrders": 24494.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5521.0,
+      "networkOrderingCustomers": 5523.0,
       "topNovicePartner": {
-        "partnerCode": "mykltv",
-        "partnerName": "olcasvo@post.cz",
+        "partnerCode": "xgn01b",
+        "partnerName": "vlckova.martina@centrum.cz",
         "revenueCzkEquiv": 0.0
       },
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 11215739.0
+        "revenueCzkEquiv": 11224389.0
       }
     }
   },
