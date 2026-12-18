@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:45:11.822549+01:00",
+  "generatedAt": "2026-12-18T14:00:03.746296+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
@@ -14,25 +14,25 @@
       "label": "CZ",
       "inventory": {
         "items": 831,
-        "availableStockTotal": 314276,
-        "pendingStockTotal": 3037,
+        "availableStockTotal": 314159,
+        "pendingStockTotal": 1869,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
       "outbound": {
-        "items": 400,
-        "scannedPages": 4,
+        "items": 600,
+        "scannedPages": 6,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-12-16T22:40:05+01:00",
-        "newestTimestamp": "2026-12-18T06:45:04+01:00"
+        "oldestTimestamp": "2026-12-16T19:35:04+01:00",
+        "newestTimestamp": "2026-12-18T14:00:03+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
         "items": 682,
-        "availableStockTotal": 45012,
-        "pendingStockTotal": 271,
+        "availableStockTotal": 38734,
+        "pendingStockTotal": 6220,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,8 +40,8 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-12-15T20:20:25+01:00",
-        "newestTimestamp": "2026-12-18T04:05:05+01:00"
+        "oldestTimestamp": "2026-12-16T09:35:27+01:00",
+        "newestTimestamp": "2026-12-18T14:00:24+01:00"
       }
     }
   },
@@ -73,8 +73,8 @@
     "datedSkuCount": 323,
     "czSkuCount": 317,
     "skSkuCount": 302,
-    "datedRowCount": 694,
-    "czRowCount": 359,
+    "datedRowCount": 691,
+    "czRowCount": 356,
     "skRowCount": 335
   },
   "storeExpiry": {
@@ -92,11 +92,11 @@
     "sourceWarnings": 2
   },
   "pairing": {
-    "allCodes": 3189,
+    "allCodes": 3191,
     "pairedProducts": 358,
-    "onlyInWpj": 1764,
+    "onlyInWpj": 1766,
     "onlyIn4px": 0,
-    "stockMismatch": 859,
+    "stockMismatch": 845,
     "lowAfterSales": 8,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
@@ -107,31 +107,31 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "12/2026",
-      "revenue": 6531285.73,
-      "cogsAndFees": 5082221.15,
+      "revenue": 6689978.18,
+      "cogsAndFees": 5199977.04,
       "logistics": 38985.1,
       "marketing": 203673.34,
       "opex": 312521.35,
       "depreciation": 399556.0,
-      "other": 34872.49,
-      "grossMargin": 1449064.58,
-      "afterLogistics": 1410079.48,
-      "afterMarketing": 1206406.14,
-      "operatingMargin": 893884.79,
-      "ebit": 494328.79,
-      "profit": 529201.28,
-      "grossMarginPct": 22.2,
-      "marketingPct": 3.1,
+      "other": 34988.78,
+      "grossMargin": 1490001.14,
+      "afterLogistics": 1451016.04,
+      "afterMarketing": 1247342.7,
+      "operatingMargin": 934821.35,
+      "ebit": 535265.35,
+      "profit": 570254.13,
+      "grossMarginPct": 22.3,
+      "marketingPct": 3.0,
       "logisticsPct": 0.6,
-      "operatingMarginPct": 13.7,
-      "profitPct": 8.1
+      "operatingMarginPct": 14.0,
+      "profitPct": 8.5
     },
     "cash": {
-      "cashOnAccounts": 18231339.62,
-      "unpaidInvoices": 2006812.25,
-      "netCashPosition": 16224527.37,
-      "overdueInvoicesCount": 6,
-      "overdueInvoicesAmount": 525787.51,
+      "cashOnAccounts": 18363821.55,
+      "unpaidInvoices": 1740435.59,
+      "netCashPosition": 16623385.96,
+      "overdueInvoicesCount": 4,
+      "overdueInvoicesAmount": 259410.85,
       "largestPayables": [
         {
           "code": "PF1661/2026",
@@ -148,14 +148,6 @@
           "amountTotal": 457170.4,
           "amountDue": 457170.4,
           "status": "12 dní do splatnosti"
-        },
-        {
-          "code": "PF1692/2026",
-          "vendor": "Selfcareacademy s.r.o.",
-          "dueDate": "16.12.2026",
-          "amountTotal": 242000.0,
-          "amountDue": 242000.0,
-          "status": "2 dní PO SPLATNOSTI"
         },
         {
           "code": "PF1643/2026",
@@ -182,20 +174,28 @@
           "status": "1 dní PO SPLATNOSTI"
         },
         {
-          "code": "PF1693/2026",
-          "vendor": "Selfcareacademy s.r.o.",
-          "dueDate": "16.12.2026",
-          "amountTotal": 24376.66,
-          "amountDue": 24376.66,
-          "status": "2 dní PO SPLATNOSTI"
-        },
-        {
           "code": "PF1642/2026",
           "vendor": "Meta Platforms Ireland Limited",
           "dueDate": "01.12.2026",
           "amountTotal": 23180.34,
           "amountDue": 23180.34,
           "status": "17 dní PO SPLATNOSTI"
+        },
+        {
+          "code": "PF1682/2026",
+          "vendor": "Kooperativa pojišťovna, a.s., Vienna Insurance Group",
+          "dueDate": "14.02.2027",
+          "amountTotal": 12117.0,
+          "amountDue": 12117.0,
+          "status": "58 dní do splatnosti"
+        },
+        {
+          "code": "PF1716/2026",
+          "vendor": "wpj s.r.o.",
+          "dueDate": "28.12.2026",
+          "amountTotal": 5748.0,
+          "amountDue": 5748.0,
+          "status": "10 dní do splatnosti"
         }
       ],
       "cashAccountsSource": {
@@ -213,8 +213,8 @@
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 2929562.93,
-            "includedBalance": 2929562.93
+            "balance": 3121166.93,
+            "includedBalance": 3121166.93
           },
           {
             "accountCode": "221118",
@@ -227,22 +227,29 @@
             "accountCode": "221111",
             "accountLabel": "221111: 107-164902 Czk THEPAY",
             "currency": "CZK: Česká koruna",
-            "balance": 789122.8,
-            "includedBalance": 789122.8
+            "balance": 363930.91,
+            "includedBalance": 363930.91
+          },
+          {
+            "accountCode": "221002",
+            "accountLabel": "221002: 131-1211280297/0100 KB EUR",
+            "currency": "CZK: Česká koruna",
+            "balance": 219101.69,
+            "includedBalance": 219101.69
+          },
+          {
+            "accountCode": "221115",
+            "accountLabel": "221115: 131-3675980207/0100 KB CZK",
+            "currency": "CZK: Česká koruna",
+            "balance": 173141.48,
+            "includedBalance": 173141.48
           },
           {
             "accountCode": "221005",
             "accountLabel": "221005: 2501338690/2010 FIO EUR",
             "currency": "CZK: Česká koruna",
-            "balance": 137374.25,
-            "includedBalance": 137374.25
-          },
-          {
-            "accountCode": "221112",
-            "accountLabel": "221112: 107-164902 EUR THEPAY",
-            "currency": "CZK: Česká koruna",
-            "balance": 104591.43,
-            "includedBalance": 104591.43
+            "balance": 138401.61,
+            "includedBalance": 138401.61
           },
           {
             "accountCode": "221117",
@@ -250,6 +257,13 @@
             "currency": "CZK: Česká koruna",
             "balance": 99497.24,
             "includedBalance": 99497.24
+          },
+          {
+            "accountCode": "221112",
+            "accountLabel": "221112: 107-164902 EUR THEPAY",
+            "currency": "CZK: Česká koruna",
+            "balance": 77390.72,
+            "includedBalance": 77390.72
           },
           {
             "accountCode": "211000",
@@ -355,20 +369,6 @@
             "currency": "CHF: Švýcarský frank",
             "balance": -217.02,
             "includedBalance": 0.0
-          },
-          {
-            "accountCode": "221001",
-            "accountLabel": "221001: 2901338673/2010 FIO CZK",
-            "currency": "PLN: Polský zlotý",
-            "balance": -3310.32,
-            "includedBalance": 0.0
-          },
-          {
-            "accountCode": "221001",
-            "accountLabel": "221001: 2901338673/2010 FIO CZK",
-            "currency": "USD: Americký dolar",
-            "balance": -46635.17,
-            "includedBalance": 0.0
           }
         ]
       }
@@ -387,8 +387,8 @@
       "performanceSpend": 3673.34,
       "brandSpend": 200000.0,
       "totalSpend": 203673.34,
-      "revenue": 6531285.73,
-      "spendShareOfRevenuePct": 3.1
+      "revenue": 6689978.18,
+      "spendShareOfRevenuePct": 3.0
     },
     "topSupplier": {
       "name": "Selfcareacademy s.r.o.",
@@ -406,22 +406,22 @@
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 40396966.0,
+      "networkRevenueCzkEquiv": 40441840.0,
       "novicePartners": 33,
       "networkPartners": 50,
       "noviceOrders": 1.0,
-      "networkOrders": 24593.0,
+      "networkOrders": 24632.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5532.0,
+      "networkOrderingCustomers": 5538.0,
       "topNovicePartner": {
-        "partnerCode": "eitfqd",
-        "partnerName": "Alise Nguyen",
+        "partnerCode": "xgn01b",
+        "partnerName": "vlckova.martina@centrum.cz",
         "revenueCzkEquiv": 0.0
       },
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 11262160.0
+        "revenueCzkEquiv": 11271054.0
       }
     }
   },
@@ -517,22 +517,22 @@
     "status": "ok",
     "summary": {
       "windowDays": 90,
-      "twistoBatchCount": 17,
-      "twistoPaidBatchCount": 17,
-      "bankTwistoTransactionCount": 17,
-      "matchedBatchCount": 17,
+      "twistoBatchCount": 18,
+      "twistoPaidBatchCount": 18,
+      "bankTwistoTransactionCount": 18,
+      "matchedBatchCount": 18,
       "unmatchedBatchCount": 0,
       "unmatchedBankTransactions": 0,
-      "twistoPaidAmount": 103594.0,
-      "twistoMatchedAmount": 103594.0,
-      "bankReceivedAmount": 103594.0,
+      "twistoPaidAmount": 106602.0,
+      "twistoMatchedAmount": 106602.0,
+      "bankReceivedAmount": 106602.0,
       "openBatchAmount": 0,
       "bankVsTwistoDelta": 0.0,
       "wpjTwistoOrderCount": 4,
       "wpjTwistoOrderAmount": 11609.0,
-      "twistoOrderAmount": 815810.0,
-      "historicalMatchedBatchAmount": 103594.0,
-      "wpjVsTwistoOrderDelta": -804201.0,
+      "twistoOrderAmount": 818818.0,
+      "historicalMatchedBatchAmount": 106602.0,
+      "wpjVsTwistoOrderDelta": -807209.0,
       "oldestOpenBatchDays": null
     },
     "source": {
@@ -545,8 +545,8 @@
         "accountId": "2901338673",
         "bankId": "2010",
         "currency": "CZK",
-        "dateStart": "2026-09-19+0200",
-        "dateEnd": "2026-12-18+0100"
+        "dateStart": "2026-09-19",
+        "dateEnd": "2026-12-18"
       },
       "wpj": {
         "status": "ok",
