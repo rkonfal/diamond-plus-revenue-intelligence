@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:08:43.691214+01:00",
+  "generatedAt": "2026-12-18T22:37:09.685244+01:00",
   "config": {
     "warehouseCode": "CZPRGA",
     "outboundMaxPages": 20,
@@ -14,8 +14,8 @@
       "label": "CZ",
       "inventory": {
         "items": 831,
-        "availableStockTotal": 314943,
-        "pendingStockTotal": 660,
+        "availableStockTotal": 313811,
+        "pendingStockTotal": 1226,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -23,16 +23,16 @@
         "items": 600,
         "scannedPages": 6,
         "topLogisticsProduct": "F1401",
-        "oldestTimestamp": "2026-12-16T21:00:02+01:00",
-        "newestTimestamp": "2026-12-18T18:55:03+01:00"
+        "oldestTimestamp": "2026-12-16T23:00:03+01:00",
+        "newestTimestamp": "2026-12-18T22:35:04+01:00"
       }
     },
     "sk": {
       "label": "SK",
       "inventory": {
         "items": 682,
-        "availableStockTotal": 38670,
-        "pendingStockTotal": 6209,
+        "availableStockTotal": 38654,
+        "pendingStockTotal": 6217,
         "freezeStockTotal": 0,
         "lowStockItems": 100
       },
@@ -40,8 +40,8 @@
         "items": 100,
         "scannedPages": 1,
         "topLogisticsProduct": "F1406",
-        "oldestTimestamp": "2026-12-16T10:40:21+01:00",
-        "newestTimestamp": "2026-12-18T17:40:14+01:00"
+        "oldestTimestamp": "2026-12-16T10:45:16+01:00",
+        "newestTimestamp": "2026-12-18T20:20:14+01:00"
       }
     }
   },
@@ -60,10 +60,10 @@
       "2 problematických nebo stornovaných objednávek.",
       "3 včera prodaných produktů je teď na nízkém skladu.",
       "10 skladových pozic je v mínusu.",
-      "10 A produktů je v kritickém riziku výpadku."
+      "11 A produktů je v kritickém riziku výpadku."
     ],
     "priorities": [
-      "Prověřit A produkty v riziku výpadku (10 SKU): 57010, 30115, 25106.",
+      "Prověřit A produkty v riziku výpadku (11 SKU): 57010, 30115, 25106.",
       "Dohlédnout BAL035 (Chvíle pro tvou ženskost), aktuálně 2 ks.",
       "Projít 2 problematických nebo stornovaných objednávek z včerejška.",
       "Projít nejbližší expirace v 4PX a rozhodnout o doprodeji nebo přesunu zásoby."
@@ -96,7 +96,7 @@
     "pairedProducts": 359,
     "onlyInWpj": 1765,
     "onlyIn4px": 0,
-    "stockMismatch": 766,
+    "stockMismatch": 807,
     "lowAfterSales": 8,
     "manualMapped4pxAliases": 0,
     "autoMapped4pxAliases": 91
@@ -107,29 +107,29 @@
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API.",
     "currentMonth": {
       "label": "12/2026",
-      "revenue": 6752746.49,
-      "cogsAndFees": 5241556.93,
+      "revenue": 6802190.71,
+      "cogsAndFees": 5274698.61,
       "logistics": 38985.1,
       "marketing": 203673.34,
       "opex": 312521.35,
       "depreciation": 399556.0,
       "other": 34988.78,
-      "grossMargin": 1511189.56,
-      "afterLogistics": 1472204.46,
-      "afterMarketing": 1268531.12,
-      "operatingMargin": 956009.77,
-      "ebit": 556453.77,
-      "profit": 591442.55,
-      "grossMarginPct": 22.4,
+      "grossMargin": 1527492.1,
+      "afterLogistics": 1488507.0,
+      "afterMarketing": 1284833.66,
+      "operatingMargin": 972312.31,
+      "ebit": 572756.31,
+      "profit": 607745.09,
+      "grossMarginPct": 22.5,
       "marketingPct": 3.0,
       "logisticsPct": 0.6,
-      "operatingMarginPct": 14.2,
-      "profitPct": 8.8
+      "operatingMarginPct": 14.3,
+      "profitPct": 8.9
     },
     "cash": {
-      "cashOnAccounts": 18384739.55,
+      "cashOnAccounts": 18393246.55,
       "unpaidInvoices": 1740435.59,
-      "netCashPosition": 16644303.96,
+      "netCashPosition": 16652810.96,
       "overdueInvoicesCount": 4,
       "overdueInvoicesAmount": 259410.85,
       "largestPayables": [
@@ -213,8 +213,8 @@
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 3142084.93,
-            "includedBalance": 3142084.93
+            "balance": 3150591.93,
+            "includedBalance": 3150591.93
           },
           {
             "accountCode": "221118",
@@ -387,7 +387,7 @@
       "performanceSpend": 3673.34,
       "brandSpend": 200000.0,
       "totalSpend": 203673.34,
-      "revenue": 6752746.49,
+      "revenue": 6802190.71,
       "spendShareOfRevenuePct": 3.0
     },
     "topSupplier": {
@@ -406,22 +406,22 @@
     },
     "summary": {
       "noviceRevenueCzkEquiv": 0.0,
-      "networkRevenueCzkEquiv": 40458815.0,
+      "networkRevenueCzkEquiv": 40486450.0,
       "novicePartners": 33,
       "networkPartners": 50,
       "noviceOrders": 1.0,
-      "networkOrders": 24643.0,
+      "networkOrders": 24664.0,
       "noviceOrderingContacts": 0.0,
-      "networkOrderingCustomers": 5540.0,
+      "networkOrderingCustomers": 5543.0,
       "topNovicePartner": {
-        "partnerCode": "97hsch",
-        "partnerName": "Hana Havlová",
+        "partnerCode": "nfljek",
+        "partnerName": "irenaprichystalova@seznam.cz",
         "revenueCzkEquiv": 0.0
       },
       "topNetworkPartner": {
         "partnerCode": "ESHOP",
         "partnerName": "E-shop (interní)",
-        "revenueCzkEquiv": 11273563.0
+        "revenueCzkEquiv": 11284189.0
       }
     }
   },
