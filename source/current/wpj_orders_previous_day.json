@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:40:38.309746+01:00",
+  "generatedAt": "2026-12-20T22:39:47.613397+01:00",
   "window": {
     "from": "2026-12-19T00:00:01+01:00",
     "to": "2026-12-20T00:00:00+01:00"
@@ -4884,10 +4884,10 @@
       },
       "dateCreated": "2026-12-19T21:38:19+01:00",
       "cancelled": false,
-      "isPaid": false,
+      "isPaid": true,
       "status": {
-        "id": 0,
-        "name": "nová"
+        "id": 1,
+        "name": "přijatá"
       },
       "totalPrice": {
         "withVat": 1185,
@@ -4960,6 +4960,60 @@
           "comment": "Autopilot: odeslána uživatelská zpráva: Upomínka nezaplacené - okamžité platby",
           "notifyStatus": "NO",
           "data": "\"{\\\"initiator\\\":\\\"autopilot\\\"}\""
+        },
+        {
+          "id": 8075728,
+          "adminId": null,
+          "orderStatus": "nová",
+          "date": "2026-12-20T20:49:07+01:00",
+          "comment": "Objednávka byla zaplacena.",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8075729,
+          "adminId": null,
+          "orderStatus": "nová",
+          "date": "2026-12-20T20:49:07+01:00",
+          "comment": "<p>Dobré zprávy: Úhrada vaší objednávky 261353740 právě dorazila. Než dočtete tento e-mail, pustíme se do práce na expedici vaší objednávky tak, aby vám dorazila co nejdříve.</p><p>Těšíte se? 😍</p><div></div>",
+          "notifyStatus": "YES",
+          "data": "\"{\\\"email_type\\\": \\\"PAYMENT_SUCCESS\\\", \\\"subject\\\": \\\"\\\\ud83c\\\\udf89 Va\\\\u0161e \\\\u00fahrada objedn\\\\u00e1vky 261353740 dorazila, startujeme\\\", \\\"isAdminEmail\\\": false, \\\"attachments\\\": [\\\"order_invoice\\\"], \\\"email_id\\\": \\\"6b283133e16e0\\\"}\""
+        },
+        {
+          "id": 8075732,
+          "adminId": null,
+          "orderStatus": "nová",
+          "date": "2026-12-20T20:50:03+01:00",
+          "comment": "[4PX] Objednávka byla vytvořena; ID: OC149400632612210082 tracking: 601125590940 účet: CZ",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8075733,
+          "adminId": null,
+          "orderStatus": "přijatá",
+          "date": "2026-12-20T20:50:03+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8075750,
+          "adminId": null,
+          "orderStatus": "přijatá",
+          "date": "2026-12-20T20:53:51+01:00",
+          "comment": "[FlexiBee] Objednávka byla ve FlexiBee zaktualizována",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8075755,
+          "adminId": null,
+          "orderStatus": "přijatá",
+          "date": "2026-12-20T20:53:57+01:00",
+          "comment": "[Flexi] Objednávka byla realizována ve Flexi;",
+          "notifyStatus": "NO",
+          "data": "null"
         }
       ],
       "deliveryType": {
@@ -37666,11 +37720,11 @@
     "statuses": [
       {
         "name": "přijatá",
-        "count": 160
+        "count": 161
       },
       {
         "name": "nová",
-        "count": 7
+        "count": 6
       }
     ],
     "paymentMethods": [
@@ -38375,11 +38429,11 @@
         "statuses": [
           {
             "name": "přijatá",
-            "count": 160
+            "count": 161
           },
           {
             "name": "nová",
-            "count": 7
+            "count": 6
           }
         ],
         "paymentMethods": [
@@ -39084,11 +39138,11 @@
         "statuses": [
           {
             "name": "přijatá",
-            "count": 146
+            "count": 147
           },
           {
             "name": "nová",
-            "count": 7
+            "count": 6
           }
         ],
         "paymentMethods": [
