@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:26:48.205005+01:00",
+  "generatedAt": "2026-12-22T08:24:41.786891+01:00",
   "window": {
     "from": "2026-12-21T00:00:01+01:00",
     "to": "2026-12-22T00:00:00+01:00"
@@ -21163,8 +21163,8 @@
       "cancelled": false,
       "isPaid": true,
       "status": {
-        "id": 3,
-        "name": "expedováno"
+        "id": 4,
+        "name": "připraveno k vyzvednutí"
       },
       "totalPrice": {
         "withVat": 1336,
@@ -21306,6 +21306,24 @@
           "adminId": null,
           "orderStatus": "expedováno",
           "date": "2026-12-21T20:00:13+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8081552,
+          "adminId": null,
+          "orderStatus": "expedováno",
+          "date": "2026-12-22T08:45:08+01:00",
+          "comment": "[4PX] Změna stavu: ready_to_pickup",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8081553,
+          "adminId": null,
+          "orderStatus": "připraveno k vyzvednutí",
+          "date": "2026-12-22T08:45:08+01:00",
           "comment": null,
           "notifyStatus": "NO",
           "data": "null"
@@ -31515,7 +31533,7 @@
     "statuses": [
       {
         "name": "expedováno",
-        "count": 62
+        "count": 61
       },
       {
         "name": "přijatá",
@@ -31528,6 +31546,10 @@
       {
         "name": "nová",
         "count": 8
+      },
+      {
+        "name": "připraveno k vyzvednutí",
+        "count": 1
       }
     ],
     "paymentMethods": [
@@ -32249,7 +32271,7 @@
         "statuses": [
           {
             "name": "expedováno",
-            "count": 62
+            "count": 61
           },
           {
             "name": "přijatá",
@@ -32262,6 +32284,10 @@
           {
             "name": "nová",
             "count": 8
+          },
+          {
+            "name": "připraveno k vyzvednutí",
+            "count": 1
           }
         ],
         "paymentMethods": [
@@ -32983,7 +33009,7 @@
         "statuses": [
           {
             "name": "expedováno",
-            "count": 60
+            "count": 59
           },
           {
             "name": "přijatá",
@@ -32996,6 +33022,10 @@
           {
             "name": "doručeno",
             "count": 2
+          },
+          {
+            "name": "připraveno k vyzvednutí",
+            "count": 1
           }
         ],
         "paymentMethods": [
