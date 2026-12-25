@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:15:10.311764+01:00",
+  "generatedAt": "2026-12-25T18:56:48.728766+01:00",
   "window": {
     "from": "2026-12-24T00:00:01+01:00",
     "to": "2026-12-25T00:00:00+01:00"
@@ -6001,10 +6001,10 @@
       },
       "dateCreated": "2026-12-24T10:18:37+01:00",
       "cancelled": false,
-      "isPaid": false,
+      "isPaid": true,
       "status": {
-        "id": 0,
-        "name": "nová"
+        "id": 1,
+        "name": "přijatá"
       },
       "totalPrice": {
         "withVat": 1586,
@@ -6057,6 +6057,60 @@
           "orderStatus": "nová",
           "date": "2026-12-24T10:22:35+01:00",
           "comment": "[FlexiBee] Objednávka byla nahrána do FlexiBee; ID: 743034",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8086511,
+          "adminId": null,
+          "orderStatus": "nová",
+          "date": "2026-12-25T14:59:02+01:00",
+          "comment": "Modul FioBank - příchozí platba č. 28022288289. Komentář plátce: Pokorný Josef.",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8086512,
+          "adminId": null,
+          "orderStatus": "nová",
+          "date": "2026-12-25T14:59:02+01:00",
+          "comment": "<p>Dobré zprávy: Úhrada vaší objednávky 261354406 právě dorazila. Než dočtete tento e-mail, pustíme se do práce na expedici vaší objednávky tak, aby vám dorazila co nejdříve.</p><p>Těšíte se? 😍</p><div></div>",
+          "notifyStatus": "YES",
+          "data": "\"{\\\"email_type\\\": \\\"PAYMENT_SUCCESS\\\", \\\"subject\\\": \\\"\\\\ud83c\\\\udf89 Va\\\\u0161e \\\\u00fahrada objedn\\\\u00e1vky 261354406 dorazila, startujeme\\\", \\\"isAdminEmail\\\": false, \\\"attachments\\\": [\\\"order_invoice\\\"], \\\"email_id\\\": \\\"6b2e76a6da42c\\\"}\""
+        },
+        {
+          "id": 8086513,
+          "adminId": null,
+          "orderStatus": "nová",
+          "date": "2026-12-25T15:00:02+01:00",
+          "comment": "[4PX] Objednávka byla vytvořena; ID: OC149400632612250020 tracking: 601125828789 účet: CZ",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8086514,
+          "adminId": null,
+          "orderStatus": "přijatá",
+          "date": "2026-12-25T15:00:02+01:00",
+          "comment": null,
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8086515,
+          "adminId": null,
+          "orderStatus": "přijatá",
+          "date": "2026-12-25T15:03:36+01:00",
+          "comment": "[FlexiBee] Objednávka byla ve FlexiBee zaktualizována",
+          "notifyStatus": "NO",
+          "data": "null"
+        },
+        {
+          "id": 8086516,
+          "adminId": null,
+          "orderStatus": "přijatá",
+          "date": "2026-12-25T15:03:41+01:00",
+          "comment": "[Flexi] Objednávka byla realizována ve Flexi;",
           "notifyStatus": "NO",
           "data": "null"
         }
@@ -12306,7 +12360,7 @@
     "statuses": [
       {
         "name": "přijatá",
-        "count": 47
+        "count": 48
       },
       {
         "name": "doručeno",
@@ -12314,7 +12368,7 @@
       },
       {
         "name": "nová",
-        "count": 3
+        "count": 2
       }
     ],
     "paymentMethods": [
@@ -12933,7 +12987,7 @@
         "statuses": [
           {
             "name": "přijatá",
-            "count": 47
+            "count": 48
           },
           {
             "name": "doručeno",
@@ -12941,7 +12995,7 @@
           },
           {
             "name": "nová",
-            "count": 3
+            "count": 2
           }
         ],
         "paymentMethods": [
@@ -13560,7 +13614,7 @@
         "statuses": [
           {
             "name": "přijatá",
-            "count": 44
+            "count": 45
           },
           {
             "name": "doručeno",
@@ -13568,7 +13622,7 @@
           },
           {
             "name": "nová",
-            "count": 3
+            "count": 2
           }
         ],
         "paymentMethods": [

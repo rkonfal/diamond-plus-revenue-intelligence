@@ -26,7 +26,7 @@
       "label": "Finance po marketingu, poslední plný měsíc"
     },
     "netCashPosition": {
-      "value": 18156561.95,
+      "value": 18162009.95,
       "label": "Aktuální čistá hotovostní pozice"
     },
     "measurementConfidence": {
@@ -76,29 +76,29 @@
     },
     "financeCurrentMonth": {
       "label": "12/2026",
-      "revenue": 7701188.16,
-      "cogsAndFees": 5937725.25,
+      "revenue": 7713607.0,
+      "cogsAndFees": 5945889.5,
       "logistics": 38985.1,
       "marketing": 203673.34,
       "opex": 320584.47,
       "depreciation": 399556.0,
       "other": 32810.79,
-      "grossMargin": 1763462.91,
-      "afterLogistics": 1724477.81,
-      "afterMarketing": 1520804.47,
-      "operatingMargin": 1200220.0,
-      "ebit": 800664.0,
-      "profit": 833474.79,
+      "grossMargin": 1767717.5,
+      "afterLogistics": 1728732.4,
+      "afterMarketing": 1525059.06,
+      "operatingMargin": 1204474.59,
+      "ebit": 804918.59,
+      "profit": 837729.38,
       "grossMarginPct": 22.9,
       "marketingPct": 2.6,
       "logisticsPct": 0.5,
       "operatingMarginPct": 15.6,
-      "profitPct": 10.8
+      "profitPct": 10.9
     },
     "cash": {
-      "cashOnAccounts": 18399278.08,
+      "cashOnAccounts": 18404726.08,
       "unpaidInvoices": 242716.13,
-      "netCashPosition": 18156561.95,
+      "netCashPosition": 18162009.95,
       "overdueInvoicesCount": 3,
       "overdueInvoicesAmount": 230599.13,
       "largestPayables": [
@@ -150,8 +150,8 @@
             "accountCode": "221001",
             "accountLabel": "221001: 2901338673/2010 FIO CZK",
             "currency": "CZK: Česká koruna",
-            "balance": 3546752.93,
-            "includedBalance": 3546752.93
+            "balance": 3552200.93,
+            "includedBalance": 3552200.93
           },
           {
             "accountCode": "221118",
@@ -312,14 +312,14 @@
     },
     "eshopYtdTotals": {
       "previous": {
-        "count": 143053,
-        "revenueWithVat": 228452476.79,
-        "averageOrderValue": 1596.98
+        "count": 143071,
+        "revenueWithVat": 228476309.6,
+        "averageOrderValue": 1596.94
       },
       "current": {
-        "count": 120558,
-        "revenueWithVat": 203847870.7,
-        "averageOrderValue": 1690.87
+        "count": 120568,
+        "revenueWithVat": 203862506.7,
+        "averageOrderValue": 1690.85
       }
     },
     "previousDayOrders": {
@@ -19062,10 +19062,10 @@
         },
         "dateCreated": "2026-12-24T10:18:37+01:00",
         "cancelled": false,
-        "isPaid": false,
+        "isPaid": true,
         "status": {
-          "id": 0,
-          "name": "nová"
+          "id": 1,
+          "name": "přijatá"
         },
         "totalPrice": {
           "withVat": 1586,
@@ -19118,6 +19118,60 @@
             "orderStatus": "nová",
             "date": "2026-12-24T10:22:35+01:00",
             "comment": "[FlexiBee] Objednávka byla nahrána do FlexiBee; ID: 743034",
+            "notifyStatus": "NO",
+            "data": "null"
+          },
+          {
+            "id": 8086511,
+            "adminId": null,
+            "orderStatus": "nová",
+            "date": "2026-12-25T14:59:02+01:00",
+            "comment": "Modul FioBank - příchozí platba č. 28022288289. Komentář plátce: Pokorný Josef.",
+            "notifyStatus": "NO",
+            "data": "null"
+          },
+          {
+            "id": 8086512,
+            "adminId": null,
+            "orderStatus": "nová",
+            "date": "2026-12-25T14:59:02+01:00",
+            "comment": "<p>Dobré zprávy: Úhrada vaší objednávky 261354406 právě dorazila. Než dočtete tento e-mail, pustíme se do práce na expedici vaší objednávky tak, aby vám dorazila co nejdříve.</p><p>Těšíte se? 😍</p><div></div>",
+            "notifyStatus": "YES",
+            "data": "\"{\\\"email_type\\\": \\\"PAYMENT_SUCCESS\\\", \\\"subject\\\": \\\"\\\\ud83c\\\\udf89 Va\\\\u0161e \\\\u00fahrada objedn\\\\u00e1vky 261354406 dorazila, startujeme\\\", \\\"isAdminEmail\\\": false, \\\"attachments\\\": [\\\"order_invoice\\\"], \\\"email_id\\\": \\\"6b2e76a6da42c\\\"}\""
+          },
+          {
+            "id": 8086513,
+            "adminId": null,
+            "orderStatus": "nová",
+            "date": "2026-12-25T15:00:02+01:00",
+            "comment": "[4PX] Objednávka byla vytvořena; ID: OC149400632612250020 tracking: 601125828789 účet: CZ",
+            "notifyStatus": "NO",
+            "data": "null"
+          },
+          {
+            "id": 8086514,
+            "adminId": null,
+            "orderStatus": "přijatá",
+            "date": "2026-12-25T15:00:02+01:00",
+            "comment": null,
+            "notifyStatus": "NO",
+            "data": "null"
+          },
+          {
+            "id": 8086515,
+            "adminId": null,
+            "orderStatus": "přijatá",
+            "date": "2026-12-25T15:03:36+01:00",
+            "comment": "[FlexiBee] Objednávka byla ve FlexiBee zaktualizována",
+            "notifyStatus": "NO",
+            "data": "null"
+          },
+          {
+            "id": 8086516,
+            "adminId": null,
+            "orderStatus": "přijatá",
+            "date": "2026-12-25T15:03:41+01:00",
+            "comment": "[Flexi] Objednávka byla realizována ve Flexi;",
             "notifyStatus": "NO",
             "data": "null"
           }
@@ -27648,7 +27702,7 @@
     "headline": "Final truth engine už běží pro finance truth, měřenou YTD customer truth, měřenou YTD order truth a první decision-grade akviziční split. Hlavní chybějící vrstva je netto contribution a backend channel reconciliation.",
     "whatIsTrulyKnown": [
       "Finance po marketingu: 3905884.48 Kč.",
-      "Čistá hotovostní pozice: 18156561.95 Kč.",
+      "Čistá hotovostní pozice: 18162009.95 Kč.",
       "Returning customers generated 315329090.87 Kč vs 12813539.29 Kč from new customers in the measured YTD window.",
       "Zpracované objednávky v měřeném YTD: 203194"
     ],
@@ -27669,7 +27723,7 @@
       "headline": "Byznys je silný, customer truth je měřený, ale marketing decisioning musí pořád procházet trust vrstvou a bucket split logikou.",
       "focus": [
         "Po marketingu zůstalo 3905884.48 Kč.",
-        "Net cash pozice je 18156561.95 Kč.",
+        "Net cash pozice je 18162009.95 Kč.",
         "Returning customers generated 315329090.87 Kč vs 12813539.29 Kč from new customers in the measured YTD window."
       ],
       "questions": [
